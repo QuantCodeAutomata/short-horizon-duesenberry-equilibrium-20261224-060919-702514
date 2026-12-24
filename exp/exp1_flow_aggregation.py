@@ -5,6 +5,7 @@ Checks the flow property, Eqs. (3)-(6), the aggregation formula of Eq. (7)
 restart property of Corollary 2.10. Run: python -m exp.exp1_flow_aggregation
 """
 
+import argparse
 import resource
 import time
 
@@ -142,12 +143,17 @@ def homogeneity_test() -> list[dict]:
     return rows
 
 
-def main() -> None:
-    """Run the mesh studies and the homogeneity test and save tables and figures."""
+def main(full: bool = False) -> None:
+    """Run the mesh studies and the homogeneity test and save tables and figures.
+
+    full: use E1_AGG_POINTS_FULL grid points per dimension in the multi-path study.
+    """
+    n_grid = config.E1_AGG_POINTS_FULL if full else config.E1_AGG_POINTS
+    chunk = config.E1_CHUNK_FULL if full else config.E1_CHUNK
     started = time.time()
     rows = []
-    for label, (points, weights) in populations(config.E1_AGG_POINTS).items():
-        rows += mesh_study(label, config.E1_PATHS, config.E1_CHUNK, points, weights)
+    for label, (points, weights) in populations(n_grid).items():
+        rows += mesh_study(label, config.E1_PATHS, chunk, points, weights)
         print(f"{label}: {time.time() - started:.0f}s", flush=True)
     points, weights = populations(config.E1_GRID_POINTS)["continuous"]
     rows += mesh_study("continuous 40x40", config.E1_GRID_PATHS, config.E1_GRID_PATHS,
@@ -179,4 +185,6 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description=main.__doc__)
+    parser.add_argument("--full", action="store_true")
+    main(parser.parse_args().full)

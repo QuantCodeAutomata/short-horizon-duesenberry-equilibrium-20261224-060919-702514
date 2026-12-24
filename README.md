@@ -50,6 +50,9 @@ python -m exp.exp6_labor_wealth
 python -m exp.exp7_labor_income
 ```
 
+`python -m exp.exp1_flow_aggregation --full` runs the 1000-path study of Experiment 1 on the
+40x40 grid of types instead of 8x8 (about 2.4 hours on one CPU).
+
 `./reproduce.sh` installs the dependencies, runs the tests and then every experiment.
 Each experiment writes its tables (`.csv`), metrics (`.json`) and figures (`.png`) to `results/`.
 

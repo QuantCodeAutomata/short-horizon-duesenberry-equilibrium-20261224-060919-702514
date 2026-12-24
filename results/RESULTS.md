@@ -18,7 +18,7 @@ Synthetic data. Meshes 2^-6 to 2^-10, 1000 paths (discrete measure with 4 atoms,
 | Stochastic term of Eq. (7) against quadratic covariation | error order 0.50 | reproduced |
 | Proposition 2.9, continuous measure | residual order 0.99, drift error 1.00, diffusion error 0.50 | reproduced |
 | Restarted aggregate (Corollary 2.10), off-mesh | order 0.51 | reproduced |
-| Temporal homogeneity (two-sample KS) | 100 repetitions: rejection frequency 0.06 at 5%, median p 0.53 (the single tests reported in `exp1_homogeneity.csv` have p = 0.15 and 0.024) | reproduced |
+| Temporal homogeneity (two-sample KS) | 100 tests (50 repetitions, 2 coordinates): rejection frequency 0.06 at 5%, median p 0.53 (the single tests reported in `exp1_homogeneity.csv` have p = 0.15 and 0.024) | reproduced |
 
 Indicator functions are discontinuous, so single paths near a set boundary keep an off-mesh error of order one; only the frequency of such paths falls with the mesh.
 
@@ -160,7 +160,7 @@ The chi primitive and u = 2 f eta/eta_0 satisfy the properties of Example 5.3 ov
 ## Deviations from the paper
 
 - The paper gives no numerical values for the flows, populations, income, impatience, endowments or meshes in Experiments 1-4, 6 and 7; `src/config.py` holds the chosen values.
-- Experiment 1: to limit run time and memory, the 1000-path study of the continuous measure uses an 8x8 grid of types; the 40x40 grid is run on 4 paths.
+- Experiment 1: the paper specifies no grid or path count. A 40x40 grid of types on 1000 paths exceeded the replication's time limit (estimated 2.4 hours on one CPU), so the 1000-path study of the continuous measure uses an 8x8 grid and the 40x40 grid is run on 4 paths. `python -m exp.exp1_flow_aggregation --full` runs the 40x40 grid on 1000 paths.
 - State-tameness: a deterministic endowment value L (bond-financed) makes H L unbounded below because H is unbounded, so it does not meet the paper's uniform lower bound. Experiments 2 and 3 therefore also run the endowment Q = q e^{-at}/H, L = -q e^{-at}/(aH), hedged in the stock, for which H L is bounded.
 - Population growth is h = 0 (Lambda = 1) in Experiments 2-4, 6 and 7; the weights of Eq. (47) are then the population weights, so A_t(x), which the paper does not define explicitly, reduces to the constant 1. The labor-wealth primitive B_t(x) of Example 5.1 is deterministic.
 - Experiment 3: the paper states pointwise convergence without a rate. xi and pi converge at order O(mesh), as does c at partition nodes (order 0.96), but the supremum of the error of c over all times does not (order 0.43): c freezes the impatience rate at the last partition node, and gamma(phi_t) moves like a Brownian path between nodes, which gives an order of about mesh^0.5.

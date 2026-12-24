@@ -31,7 +31,9 @@ python -m exp.exp6_labor_wealth
 python -m exp.exp7_labor_income
 ```
 
-These commands run the full configuration; there is no reduced mode to switch on.
+Experiment 1 studies the continuous measure on an 8x8 grid of types on 1000 paths (and the 40x40
+grid on 4 paths); `python -m exp.exp1_flow_aggregation --full` runs the 40x40 grid on all 1000
+paths (about 2.4 hours). The other experiments have a single configuration.
 
 ## Conventions
 

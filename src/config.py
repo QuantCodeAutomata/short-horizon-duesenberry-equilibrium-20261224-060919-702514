@@ -34,7 +34,9 @@ E1_ATOMS = ((-1.0, 0.5), (0.0, 0.0), (0.8, -0.4), (1.5, 1.0))  # discrete atoms;
 E1_ATOM_WEIGHTS = (0.2, 0.4, 0.25, 0.15)  # discrete weights (-); not specified in the paper
 E1_PATHS = 1000  # paths for pathwise identity studies (-); not specified in the paper
 E1_CHUNK = 100  # paths per chunk (-); memory control
+E1_CHUNK_FULL = 4  # paths per chunk with --full (-); memory control
 E1_AGG_POINTS = 8  # grid points per dimension of the multi-path aggregate studies; not specified
+E1_AGG_POINTS_FULL = 40  # the same with --full (-); not specified in the paper
 E1_KS_PATHS = 20000  # paths per sample of the KS homogeneity test (-); not specified in the paper
 E1_KS_DT_EXPONENT = 8  # dt = 2^-8 of the KS test; not specified in the paper
 E1_KS_REPLICATIONS = 50  # independent repetitions of the KS test (-); not specified in the paper
