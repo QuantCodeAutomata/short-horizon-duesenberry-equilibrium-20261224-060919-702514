@@ -50,7 +50,6 @@ E1_ZETA_DECAY = 1.0  # zeta_u = e^{-u} in the Assumption 2.7 field (1/year); not
 RATE = 0.02  # constant short rate r (1/year); not specified in the paper
 THETA = 0.30  # constant market price of risk vartheta; not specified in the paper
 STOCK_VOL = 0.18  # stock volatility sigma (1/sqrt(year)); not specified in the paper
-DIVIDEND_YIELD = 0.03  # dividend yield delta (1/year); not specified in the paper
 ENDOWMENT_DECAY = 0.05  # a in Q_t = q e^{-at} (1/year), a + r > 0; not specified in the paper
 TYPES = (-1.0, -0.25, 0.5, 1.25)  # type states x_i; not specified in the paper
 TYPE_WEIGHTS = (0.3, 0.3, 0.25, 0.15)  # mu = sum w_i delta_{x_i}; not specified in the paper
@@ -167,7 +166,6 @@ E5_RATE_SAMPLE = (1952, 2011)  # 1952.I-2011.IV observed rate window (Remark 4.9
 E5_LABOR_SHARE = 2.0 / 3.0  # labor-wealth share P^L/P^W (Remark 4.9)
 E5_CORRELATIONS = (-0.5, 0.0, 0.5, 1.0)  # corr(labor, equity wealth) scenarios; not specified
 E5_BOOTSTRAP_REPS = 5000  # bootstrap replications for CIs (-); not specified in the paper
-E5_POSTWAR_START = 1952  # first year of the post-war consumption estimates (Remark 4.9 window)
 E5_BORROWING_SERIES = ("TERMCBCCALLNS", "TERMCBPER24NS")  # FRED credit-card and 24-month
 # personal-loan rates; series choice not specified in the paper
 E5_CONSUMPTION_SERIES = (  # (FRED id, label, periods per year) of consumption estimates

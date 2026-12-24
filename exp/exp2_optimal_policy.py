@@ -224,7 +224,7 @@ def dual_checks() -> list[dict]:
 
 def plot_gaps(table: pd.DataFrame) -> None:
     """Relative utility gap of each alternative strategy against the horizon."""
-    alpha, beta = config.E2_PREFERENCES[1]
+    alpha, beta = config.E2_PREFERENCES[len(config.E2_PREFERENCES) // 2]
     part = table[(table["alpha"] == alpha) & (table["beta"] == beta)
                  & (table["strategy"] != "candidate (Theorem 3.8)")]
     fig, ax = plt.subplots(figsize=(10, 6))
@@ -255,13 +255,16 @@ def main() -> None:
     alternatives = optimality[optimality["strategy"] != "candidate (Theorem 3.8)"]
     candidate = optimality[optimality["strategy"] == "candidate (Theorem 3.8)"]
     finest = identities[identities["dt"] == identities["dt"].min()]
-    orders = {}
-    for quantity, part in identities[identities["endowment"] == "state_price"].groupby("quantity"):
+    by_endowment = {}
+    for (endowment, quantity), part in identities.groupby(["endowment", "quantity"]):
         means = part.groupby("dt")["mean_over_paths"].mean()
-        orders[f"order {quantity}"] = convergence_order(means.index.to_numpy(), means.to_numpy())
+        order = convergence_order(means.index.to_numpy(), means.to_numpy())
+        by_endowment[f"order {quantity} ({endowment})"] = None if np.isnan(order) else order
+        by_endowment[f"finest max {quantity} ({endowment})"] = finest.loc[
+            (finest["endowment"] == endowment) & (finest["quantity"] == quantity),
+            "max_over_paths"].max()
     save_metrics({
-        **{f"finest max {q}": v for q, v in finest.groupby("quantity")["max_over_paths"].max().items()},
-        **{k: (None if np.isnan(v) else v) for k, v in orders.items()},
+        **by_endowment,
         "n_alternative_cases": len(alternatives),
         "alternatives_with_positive_gap": int((alternatives["relative_gap"] > 0).sum()),
         "min_relative_gap": alternatives["relative_gap"].min(),
