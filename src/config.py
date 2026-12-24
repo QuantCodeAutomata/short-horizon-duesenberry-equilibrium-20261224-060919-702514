@@ -41,6 +41,9 @@ E1_KS_TIMES = (0.25, 0.75)  # (s, t) of the temporal-homogeneity test; not speci
 E1_KS_POINTS = ((-1.0, 0.5), (0.8, -0.4))  # states x of the KS test; not specified in the paper
 E1_FLOW_TIMES = (0.0, 0.296875, 0.90625)  # (r, s, t), multiples of 2^-6; not specified
 E1_RESTART_PAIRS = ((0.25, 0.5), (0.3125, 0.40625), (0.5, 0.5))  # (t, u) of Eq. (6); not specified
+E1_FLOW_TIMES_OFF = (0.1, 0.45, 0.95)  # (r, s, t) off the coarse meshes; not specified
+E1_RESTART_PAIRS_OFF = ((0.3, 0.45), (0.55, 0.3))  # (t, u) off the coarse meshes; not specified
+E1_GRID_PATHS = 4  # paths of the 40x40 continuous-population study (-); not specified
 E1_ZETA_DECAY = 1.0  # zeta_u = e^{-u} in the Assumption 2.7 field (1/year); not specified
 
 # --- Experiments 2 and 3: market and endowment (Section 3) ---------------------------

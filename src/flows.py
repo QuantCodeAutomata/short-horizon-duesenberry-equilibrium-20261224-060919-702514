@@ -48,6 +48,19 @@ def euler_maruyama(
     return path
 
 
+def euler_endpoint(
+    x0: np.ndarray, drift: Drift, diffusion: np.ndarray, dw: np.ndarray, dts: np.ndarray | float
+) -> np.ndarray:
+    """Terminal value of ``euler_maruyama`` without storing the path (fine reference meshes)."""
+    n_steps, n_paths = dw.shape[:2]
+    steps = np.broadcast_to(np.asarray(dts, dtype=float), (n_steps,))
+    state = np.broadcast_to(x0, (n_paths,) + x0.shape[-2:])
+    shocks = dw @ np.asarray(diffusion, dtype=float).T
+    for k in range(n_steps):
+        state = state + drift(state) * steps[k] + shocks[k][:, None, :]
+    return state
+
+
 def brownian_flow_1d(x: np.ndarray, t: np.ndarray, w: np.ndarray, rho: float, vol: float) -> np.ndarray:
     """Explicit flow phi_{0,t}(x) = x + rho t + vol W_t, shape (n_t, n_paths, n_types)."""
     return x[None, None, :] + (rho * t[:, None] + vol * w)[:, :, None]

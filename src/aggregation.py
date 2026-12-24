@@ -11,7 +11,7 @@ import numpy as np
 import sympy as sp
 
 from src import config
-from src.flows import euler_maruyama, ou_drift, segment_increments
+from src.flows import euler_endpoint, euler_maruyama, ou_drift, segment_increments
 from src.numerics import cumulative_sum, cumulative_trapezoid
 
 DIFFUSION = config.E1_VOL * np.eye(2)
@@ -93,7 +93,7 @@ def flow_cocycles(
     direct = flow_segment(points, dw_fine, r, t, stride, dt_fine)
     first = flow_segment(points, dw_fine, r, s, stride, dt_fine)
     second = flow_segment(first.path[-1], dw_fine, s, t, stride, dt_fine)
-    reference = flow_segment(points, dw_fine, r, t, 1, dt_fine)
+    reference = euler_endpoint(points, DRIFT, DIFFUSION, dw_fine[r:t], dt_fine)
 
     end_direct, end_composed = direct.path[-1], second.path[-1]
     weight_direct = direct.weight[-1]
@@ -105,7 +105,7 @@ def flow_cocycles(
     measure_composed = np.einsum("pmb,m->pb", kernel_composed, weights)
     return {
         "flow": np.abs(end_direct - end_composed).max(axis=(1, 2)),
-        "strong_error": np.abs(end_direct - reference.path[-1]).max(axis=(1, 2)),
+        "strong_error": np.abs(end_direct - reference).max(axis=(1, 2)),
         "weight_cocycle": np.abs(weight_direct - weight_composed).max(axis=1),
         "kernel_cocycle": np.abs(kernel_direct - kernel_composed).max(axis=(1, 2)),
         "indicator_mismatch": (in_direct != in_composed).mean(axis=(1, 2)),
