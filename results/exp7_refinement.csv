@@ -1,0 +1,271 @@
+case,quantity,dt,n_paths,mean_over_paths,se,min_over_paths,max_over_paths
+Example 5.3 chi primitive,min_P,0.015625,10000,13.1905,0.000741791,12.6518,13.2562
+Example 5.3 chi primitive,price_identity_L_plus_eta_over_H,0.015625,10000,4.00624e-16,8.51497e-19,2.22045e-16,5.55112e-16
+Example 5.3 chi primitive,max_int_y_chi,0.015625,10000,0.25,2.77556e-19,0.25,0.25
+Example 5.3 chi primitive,max_int_y_u,0.015625,10000,0.682415,2.44927e-05,0.680963,0.71151
+Example 5.3 chi primitive,min_u,0.015625,10000,0.0209227,6.97906e-06,0.0187827,0.0234879
+Example 5.3 chi primitive,H0_error,0.015625,10000,1.77636e-18,1.97807e-19,0,2.22045e-16
+Example 5.3 chi primitive,no_arbitrage_abs,0.015625,10000,2.46228e-17,4.08294e-20,1.36609e-17,4.57533e-17
+Example 5.3 chi primitive,kappa_minus_one_abs,0.015625,10000,0,0,0,0
+Example 5.3 chi primitive,log_H_reconstruction,0.015625,10000,0.000550036,2.46856e-06,0.000133503,0.00208229
+Example 5.3 chi primitive,log_P_reconstruction,0.015625,10000,0.000554256,2.4136e-06,0.000142665,0.00207253
+Example 5.3 chi primitive,sigma_rmse,0.015625,10000,0.88112,0.00154104,0.493174,1.82235
+Example 5.3 chi primitive,theta_rmse,0.015625,10000,0.899255,0.00156426,0.503596,1.86636
+Example 5.3 chi primitive,sigma_minus_theta,0.015625,10000,0.0983552,0.00010943,0.0626393,0.141966
+Example 5.3 chi primitive,stock_exact,0.015625,10000,4.16822e-16,7.37008e-19,2.22045e-16,6.66134e-16
+Example 5.3 chi primitive,commodity,0.015625,10000,1.39377e-16,1.01691e-18,0,2.22045e-16
+Example 5.3 chi primitive,money,0.015625,10000,4.00624e-16,8.51497e-19,2.22045e-16,5.55112e-16
+Example 5.3 chi primitive,stock,0.015625,10000,8.52716e-07,2.27607e-09,3.82587e-07,2.30483e-06
+Example 5.3 chi primitive,stock_rmse,0.015625,10000,3.22619e-07,4.86955e-10,1.71534e-07,6.22215e-07
+Example 5.3 chi primitive,varpi_vs_minus_L,0.015625,10000,8.52716e-07,2.27607e-09,3.82587e-07,2.30483e-06
+Example 5.3 chi primitive,min_Q,0.015625,10000,0.109414,1.70117e-05,0.102966,0.116638
+Example 5.3 chi primitive,max_L,0.015625,10000,-0.697752,0.000200854,-0.7712,-0.63688
+Example 5.3 chi primitive,max_abs_HL_over_bound,0.015625,10000,1,1.98603e-19,1,1
+Example 5.3 chi primitive,constancy_HL_minus_int_HQ_rel,0.015625,10000,1.55755e-07,2.13412e-10,7.63078e-08,2.24688e-07
+Example 5.3 chi primitive,constant_value_error_rel,0.015625,10000,2.09335e-18,2.33106e-19,0,2.61669e-16
+Example 5.3 chi primitive,min_sin_angle_Sigma,0.015625,10000,0.447214,8.41136e-19,0.447214,0.447214
+Example 5.3 chi primitive,min_uSigmaI_plus_vSigmaGamma,0.015625,10000,0.033236,7.05579e-08,0.0330649,0.0332373
+Example 5.3 u = f + offset + eps t,min_P,0.015625,10000,13.8722,0.00191573,12.92,14.1399
+Example 5.3 u = f + offset + eps t,price_identity_L_plus_eta_over_H,0.015625,10000,3.76643e-16,8.84036e-19,2.22045e-16,5.55112e-16
+Example 5.3 u = f + offset + eps t,max_int_y_chi,0.015625,10000,0.2,2.77556e-19,0.2,0.2
+Example 5.3 u = f + offset + eps t,max_int_y_u,0.015625,10000,0.252,1.11022e-18,0.252,0.252
+Example 5.3 u = f + offset + eps t,min_u,0.015625,10000,0.0102262,0,0.0102262,0.0102262
+Example 5.3 u = f + offset + eps t,H0_error,0.015625,10000,1.77636e-18,1.97807e-19,0,2.22045e-16
+Example 5.3 u = f + offset + eps t,no_arbitrage_abs,0.015625,10000,2.5812e-17,4.13597e-20,1.50704e-17,4.81386e-17
+Example 5.3 u = f + offset + eps t,kappa_minus_one_abs,0.015625,10000,0,0,0,0
+Example 5.3 u = f + offset + eps t,log_H_reconstruction,0.015625,10000,0.000550036,2.46856e-06,0.000133503,0.00208229
+Example 5.3 u = f + offset + eps t,log_P_reconstruction,0.015625,10000,0.000564423,2.49989e-06,0.000129452,0.00212349
+Example 5.3 u = f + offset + eps t,sigma_rmse,0.015625,10000,0.873809,0.00151317,0.489252,1.78788
+Example 5.3 u = f + offset + eps t,theta_rmse,0.015625,10000,0.899255,0.00156426,0.503596,1.86636
+Example 5.3 u = f + offset + eps t,sigma_minus_theta,0.015625,10000,0.18783,0.000176927,0.127072,0.258894
+Example 5.3 u = f + offset + eps t,stock_exact,0.015625,10000,3.90343e-16,8.21525e-19,2.22045e-16,5.55112e-16
+Example 5.3 u = f + offset + eps t,commodity,0.015625,10000,1.67943e-16,9.25981e-19,0,2.22045e-16
+Example 5.3 u = f + offset + eps t,money,0.015625,10000,3.76643e-16,8.84036e-19,2.22045e-16,5.55112e-16
+Example 5.3 u = f + offset + eps t,stock,0.015625,10000,2.05405e-14,6.60106e-17,7.10543e-15,6.9611e-14
+Example 5.3 u = f + offset + eps t,stock_rmse,0.015625,10000,7.18432e-15,1.39937e-17,3.16955e-15,1.501e-14
+Example 5.3 u = f + offset + eps t,varpi_vs_minus_L,0.015625,10000,2.05385e-14,6.6027e-17,7.13462e-15,6.96917e-14
+Example 5.3 u = f + offset + eps t,min_Q,0.015625,10000,0.0523295,1.1759e-05,0.0472535,0.0544399
+Example 5.3 u = f + offset + eps t,max_L,0.015625,10000,-0.642378,0.00015075,-0.678857,-0.589902
+Example 5.3 u = f + offset + eps t,max_abs_HL_over_bound,0.015625,10000,1,9.93014e-20,1,1
+Example 5.3 u = f + offset + eps t,constancy_HL_minus_int_HQ_rel,0.015625,10000,4.88359e-16,4.83327e-19,3.5625e-16,7.88396e-16
+Example 5.3 u = f + offset + eps t,constant_value_error_rel,0.015625,10000,2.35269e-18,2.61985e-19,0,2.94086e-16
+Example 5.3 u = f + offset + eps t,min_chi,0.015625,10000,0.00704778,1.1251e-07,0.00700793,0.00709344
+Example 5.3 u = f + offset + eps t,max_dchi_dt,0.015625,10000,-0.000162428,2.47088e-08,-0.00016565,-0.000143205
+Example 5.3 u = f + offset + eps t,min_slack_51_left,0.015625,10000,0.05,1.38778e-19,0.05,0.05
+Example 5.3 u = f + offset + eps t,min_slack_51_right,0.015625,10000,0.111105,5.62289e-06,0.109137,0.11342
+Example 5.3 u = f + offset + eps t,integration_by_parts_residual,0.015625,10000,6.2255e-09,2.24028e-11,1.2462e-09,1.38101e-08
+Example 5.3 u = f + offset + eps t,u_identity_residual,0.015625,10000,1.73508e-05,5.67336e-08,6.44951e-06,6.27307e-05
+Example 5.3 u = f + offset + eps t,min_sin_angle_Sigma,0.015625,10000,0.447214,8.41136e-19,0.447214,0.447214
+Example 5.3 u = f + offset + eps t,min_uSigmaI_plus_vSigmaGamma,0.015625,10000,0.033236,7.05579e-08,0.0330649,0.0332373
+Example 5.3 u = 2 f eta/eta0,min_P,0.015625,10000,13.9777,0.00141322,13.1465,14.1399
+Example 5.3 u = 2 f eta/eta0,price_identity_L_plus_eta_over_H,0.015625,10000,3.70226e-16,8.95556e-19,2.22045e-16,5.55112e-16
+Example 5.3 u = 2 f eta/eta0,max_int_y_chi,0.015625,10000,0.2,2.77556e-19,0.2,0.2
+Example 5.3 u = 2 f eta/eta0,max_int_y_u,0.015625,10000,0.4,5.55112e-19,0.4,0.4
+Example 5.3 u = 2 f eta/eta0,min_u,0.015625,10000,0.0131955,4.5716e-07,0.0130356,0.0133838
+Example 5.3 u = 2 f eta/eta0,H0_error,0.015625,10000,1.77636e-18,1.97807e-19,0,2.22045e-16
+Example 5.3 u = 2 f eta/eta0,no_arbitrage_abs,0.015625,10000,2.52694e-17,4.26889e-20,1.38778e-17,4.73796e-17
+Example 5.3 u = 2 f eta/eta0,kappa_minus_one_abs,0.015625,10000,0,0,0,0
+Example 5.3 u = 2 f eta/eta0,log_H_reconstruction,0.015625,10000,0.000550036,2.46856e-06,0.000133503,0.00208229
+Example 5.3 u = 2 f eta/eta0,log_P_reconstruction,0.015625,10000,0.000558216,2.46592e-06,0.000139247,0.0021005
+Example 5.3 u = 2 f eta/eta0,sigma_rmse,0.015625,10000,0.875363,0.00152277,0.489549,1.8002
+Example 5.3 u = 2 f eta/eta0,theta_rmse,0.015625,10000,0.899255,0.00156426,0.503596,1.86636
+Example 5.3 u = 2 f eta/eta0,sigma_minus_theta,0.015625,10000,0.154428,0.00014593,0.104263,0.212894
+Example 5.3 u = 2 f eta/eta0,stock_exact,0.015625,10000,3.83416e-16,8.44673e-19,2.22045e-16,5.55112e-16
+Example 5.3 u = 2 f eta/eta0,commodity,0.015625,10000,1.70142e-16,9.18567e-19,0,2.22045e-16
+Example 5.3 u = 2 f eta/eta0,money,0.015625,10000,3.70226e-16,8.95556e-19,2.22045e-16,5.55112e-16
+Example 5.3 u = 2 f eta/eta0,stock,0.015625,10000,9.47654e-07,2.50199e-09,3.62656e-07,2.82092e-06
+Example 5.3 u = 2 f eta/eta0,stock_rmse,0.015625,10000,3.64468e-07,5.5769e-10,1.9373e-07,7.19463e-07
+Example 5.3 u = 2 f eta/eta0,varpi_vs_minus_L,0.015625,10000,9.47654e-07,2.50199e-09,3.62656e-07,2.82092e-06
+Example 5.3 u = 2 f eta/eta0,min_Q,0.015625,10000,0.0683365,1.92599e-05,0.0619575,0.0773663
+Example 5.3 u = 2 f eta/eta0,max_L,0.015625,10000,-0.60581,0.000175887,-0.665433,-0.549743
+Example 5.3 u = 2 f eta/eta0,max_abs_HL_over_bound,0.015625,10000,1,9.93014e-20,1,1
+Example 5.3 u = 2 f eta/eta0,constancy_HL_minus_int_HQ_rel,0.015625,10000,9.55085e-08,2.97737e-10,1.88849e-08,1.90683e-07
+Example 5.3 u = 2 f eta/eta0,constant_value_error_rel,0.015625,10000,2.35269e-18,2.61985e-19,0,2.94086e-16
+Example 5.3 u = 2 f eta/eta0,min_chi,0.015625,10000,0.00659777,2.2858e-07,0.00651782,0.00669191
+Example 5.3 u = 2 f eta/eta0,max_dchi_dt,0.015625,10000,-0.00036711,1.80469e-07,-0.000426269,-0.000305093
+Example 5.3 u = 2 f eta/eta0,min_slack_51_left,0.015625,10000,0.104011,7.20714e-06,0.101505,0.106999
+Example 5.3 u = 2 f eta/eta0,min_slack_51_right,0.015625,10000,0.104011,7.20707e-06,0.101505,0.106999
+Example 5.3 u = 2 f eta/eta0,integration_by_parts_residual,0.015625,10000,2.49623e-08,7.78172e-11,4.9358e-09,4.98375e-08
+Example 5.3 u = 2 f eta/eta0,u_identity_residual,0.015625,10000,3.96948e-05,1.31e-07,1.39909e-05,0.000148147
+Example 5.3 u = 2 f eta/eta0,min_sin_angle_Sigma,0.015625,10000,0.447214,8.41136e-19,0.447214,0.447214
+Example 5.3 u = 2 f eta/eta0,min_uSigmaI_plus_vSigmaGamma,0.015625,10000,0.033236,7.05579e-08,0.0330649,0.0332373
+Example 5.3 chi primitive,min_P,0.00390625,10000,13.1831,0.000748106,12.6497,13.2562
+Example 5.3 chi primitive,price_identity_L_plus_eta_over_H,0.00390625,10000,4.49396e-16,2.56351e-19,2.22045e-16,5.55112e-16
+Example 5.3 chi primitive,max_int_y_chi,0.00390625,10000,0.25,2.77556e-19,0.25,0.25
+Example 5.3 chi primitive,max_int_y_u,0.00390625,10000,0.68287,2.57805e-05,0.680963,0.712442
+Example 5.3 chi primitive,min_u,0.00390625,10000,0.0209005,6.93003e-06,0.0187853,0.0234486
+Example 5.3 chi primitive,H0_error,0.00390625,10000,1.77636e-18,1.97807e-19,0,2.22045e-16
+Example 5.3 chi primitive,no_arbitrage_abs,0.00390625,10000,2.84452e-17,3.98378e-20,1.71846e-17,5.06322e-17
+Example 5.3 chi primitive,kappa_minus_one_abs,0.00390625,10000,0,0,0,0
+Example 5.3 chi primitive,log_H_reconstruction,0.00390625,10000,0.000263281,1.17707e-06,5.94331e-05,0.00091503
+Example 5.3 chi primitive,log_P_reconstruction,0.00390625,10000,0.000263743,1.16744e-06,5.73737e-05,0.000900951
+Example 5.3 chi primitive,sigma_rmse,0.00390625,10000,0.438802,0.0005932,0.268797,0.71868
+Example 5.3 chi primitive,theta_rmse,0.00390625,10000,0.4411,0.000596959,0.269217,0.72678
+Example 5.3 chi primitive,sigma_minus_theta,0.00390625,10000,0.024568,2.73099e-05,0.015648,0.0354596
+Example 5.3 chi primitive,stock_exact,0.00390625,10000,4.54325e-16,3.27279e-19,2.22045e-16,6.66134e-16
+Example 5.3 chi primitive,commodity,0.00390625,10000,1.75226e-16,8.84332e-19,0,2.22045e-16
+Example 5.3 chi primitive,money,0.00390625,10000,4.49396e-16,2.56351e-19,2.22045e-16,5.55112e-16
+Example 5.3 chi primitive,stock,0.00390625,10000,3.15519e-08,5.17247e-11,2.00478e-08,6.24856e-08
+Example 5.3 chi primitive,stock_rmse,0.00390625,10000,1.64966e-08,1.29237e-11,1.16536e-08,2.21025e-08
+Example 5.3 chi primitive,varpi_vs_minus_L,0.00390625,10000,3.15519e-08,5.17247e-11,2.00478e-08,6.24856e-08
+Example 5.3 chi primitive,min_Q,0.00390625,10000,0.109371,1.69231e-05,0.102857,0.116492
+Example 5.3 chi primitive,max_L,0.00390625,10000,-0.697136,0.000199421,-0.769763,-0.636486
+Example 5.3 chi primitive,max_abs_HL_over_bound,0.00390625,10000,1,1.98603e-19,1,1
+Example 5.3 chi primitive,constancy_HL_minus_int_HQ_rel,0.00390625,10000,9.773e-09,1.32993e-11,4.78015e-09,1.40667e-08
+Example 5.3 chi primitive,constant_value_error_rel,0.00390625,10000,2.09335e-18,2.33106e-19,0,2.61669e-16
+Example 5.3 chi primitive,min_sin_angle_Sigma,0.00390625,10000,0.447214,1.13601e-18,0.447214,0.447214
+Example 5.3 chi primitive,min_uSigmaI_plus_vSigmaGamma,0.00390625,10000,0.0332328,1.08637e-07,0.0330547,0.0332373
+Example 5.3 u = f + offset + eps t,min_P,0.00390625,10000,13.8623,0.00191562,12.9201,14.1399
+Example 5.3 u = f + offset + eps t,price_identity_L_plus_eta_over_H,0.00390625,10000,4.4289e-16,2.60568e-19,2.22045e-16,5.55112e-16
+Example 5.3 u = f + offset + eps t,max_int_y_chi,0.00390625,10000,0.2,2.77556e-19,0.2,0.2
+Example 5.3 u = f + offset + eps t,max_int_y_u,0.00390625,10000,0.252,1.11022e-18,0.252,0.252
+Example 5.3 u = f + offset + eps t,min_u,0.00390625,10000,0.0102262,0,0.0102262,0.0102262
+Example 5.3 u = f + offset + eps t,H0_error,0.00390625,10000,1.77636e-18,1.97807e-19,0,2.22045e-16
+Example 5.3 u = f + offset + eps t,no_arbitrage_abs,0.00390625,10000,2.96125e-17,4.03682e-20,1.75641e-17,5.26922e-17
+Example 5.3 u = f + offset + eps t,kappa_minus_one_abs,0.00390625,10000,0,0,0,0
+Example 5.3 u = f + offset + eps t,log_H_reconstruction,0.00390625,10000,0.000263281,1.17707e-06,5.94331e-05,0.00091503
+Example 5.3 u = f + offset + eps t,log_P_reconstruction,0.00390625,10000,0.00026523,1.17869e-06,6.04569e-05,0.000916567
+Example 5.3 u = f + offset + eps t,sigma_rmse,0.00390625,10000,0.437889,0.000588692,0.269501,0.711941
+Example 5.3 u = f + offset + eps t,theta_rmse,0.00390625,10000,0.4411,0.000596959,0.269217,0.72678
+Example 5.3 u = f + offset + eps t,sigma_minus_theta,0.00390625,10000,0.046916,4.41805e-05,0.031734,0.0646671
+Example 5.3 u = f + offset + eps t,stock_exact,0.00390625,10000,4.45977e-16,2.55378e-19,2.22045e-16,5.55112e-16
+Example 5.3 u = f + offset + eps t,commodity,0.00390625,10000,1.86462e-16,8.03344e-19,0,2.22045e-16
+Example 5.3 u = f + offset + eps t,money,0.00390625,10000,4.4289e-16,2.60568e-19,2.22045e-16,5.55112e-16
+Example 5.3 u = f + offset + eps t,stock,0.00390625,10000,1.88464e-14,4.9957e-17,8.21565e-15,5.17364e-14
+Example 5.3 u = f + offset + eps t,stock_rmse,0.00390625,10000,7.20932e-15,1.16193e-17,3.8017e-15,1.37589e-14
+Example 5.3 u = f + offset + eps t,varpi_vs_minus_L,0.00390625,10000,1.88463e-14,4.99572e-17,8.19722e-15,5.18212e-14
+Example 5.3 u = f + offset + eps t,min_Q,0.00390625,10000,0.0522718,1.17268e-05,0.0472671,0.0544399
+Example 5.3 u = f + offset + eps t,max_L,0.00390625,10000,-0.641802,0.000150103,-0.678857,-0.590049
+Example 5.3 u = f + offset + eps t,max_abs_HL_over_bound,0.00390625,10000,1,9.93014e-20,1,1
+Example 5.3 u = f + offset + eps t,constancy_HL_minus_int_HQ_rel,0.00390625,10000,5.58993e-16,5.13415e-19,4.4113e-16,8.82259e-16
+Example 5.3 u = f + offset + eps t,constant_value_error_rel,0.00390625,10000,2.35269e-18,2.61985e-19,0,2.94086e-16
+Example 5.3 u = f + offset + eps t,min_chi,0.00390625,10000,0.00704777,1.12221e-07,0.00700796,0.00709337
+Example 5.3 u = f + offset + eps t,max_dchi_dt,0.00390625,10000,-0.000162054,2.48751e-08,-0.000164799,-0.00014322
+Example 5.3 u = f + offset + eps t,min_slack_51_left,0.00390625,10000,0.05,1.38778e-19,0.05,0.05
+Example 5.3 u = f + offset + eps t,min_slack_51_right,0.00390625,10000,0.111104,5.6084e-06,0.109139,0.113416
+Example 5.3 u = f + offset + eps t,integration_by_parts_residual,0.00390625,10000,3.94374e-10,1.39585e-12,8.0176e-11,8.7434e-10
+Example 5.3 u = f + offset + eps t,u_identity_residual,0.00390625,10000,5.37971e-06,1.46874e-08,2.06482e-06,1.5834e-05
+Example 5.3 u = f + offset + eps t,min_sin_angle_Sigma,0.00390625,10000,0.447214,1.13601e-18,0.447214,0.447214
+Example 5.3 u = f + offset + eps t,min_uSigmaI_plus_vSigmaGamma,0.00390625,10000,0.0332328,1.08637e-07,0.0330547,0.0332373
+Example 5.3 u = 2 f eta/eta0,min_P,0.00390625,10000,13.9686,0.00141543,13.1455,14.1399
+Example 5.3 u = 2 f eta/eta0,price_identity_L_plus_eta_over_H,0.00390625,10000,4.39782e-16,2.84994e-19,2.22045e-16,5.55112e-16
+Example 5.3 u = 2 f eta/eta0,max_int_y_chi,0.00390625,10000,0.2,2.77556e-19,0.2,0.2
+Example 5.3 u = 2 f eta/eta0,max_int_y_u,0.00390625,10000,0.4,5.55112e-19,0.4,0.4
+Example 5.3 u = 2 f eta/eta0,min_u,0.00390625,10000,0.0131955,4.55981e-07,0.0130358,0.0133835
+Example 5.3 u = 2 f eta/eta0,H0_error,0.00390625,10000,1.77636e-18,1.97807e-19,0,2.22045e-16
+Example 5.3 u = 2 f eta/eta0,no_arbitrage_abs,0.00390625,10000,2.90611e-17,4.13287e-20,1.8323e-17,4.91144e-17
+Example 5.3 u = 2 f eta/eta0,kappa_minus_one_abs,0.00390625,10000,0,0,0,0
+Example 5.3 u = 2 f eta/eta0,log_H_reconstruction,0.00390625,10000,0.000263281,1.17707e-06,5.94331e-05,0.00091503
+Example 5.3 u = 2 f eta/eta0,log_P_reconstruction,0.00390625,10000,0.000264355,1.17471e-06,5.73443e-05,0.00091171
+Example 5.3 u = 2 f eta/eta0,sigma_rmse,0.00390625,10000,0.438083,0.000590278,0.269064,0.714149
+Example 5.3 u = 2 f eta/eta0,theta_rmse,0.00390625,10000,0.4411,0.000596959,0.269217,0.72678
+Example 5.3 u = 2 f eta/eta0,sigma_minus_theta,0.00390625,10000,0.0385729,3.64397e-05,0.0260369,0.0531768
+Example 5.3 u = 2 f eta/eta0,stock_exact,0.00390625,10000,4.4299e-16,2.46764e-19,2.22045e-16,5.55112e-16
+Example 5.3 u = 2 f eta/eta0,commodity,0.00390625,10000,1.86373e-16,8.05862e-19,0,2.22045e-16
+Example 5.3 u = 2 f eta/eta0,money,0.00390625,10000,4.39782e-16,2.84994e-19,2.22045e-16,5.55112e-16
+Example 5.3 u = 2 f eta/eta0,stock,0.00390625,10000,3.60923e-08,5.99374e-11,2.21356e-08,7.84557e-08
+Example 5.3 u = 2 f eta/eta0,stock_rmse,0.00390625,10000,1.90326e-08,1.62712e-11,1.34543e-08,2.62236e-08
+Example 5.3 u = 2 f eta/eta0,varpi_vs_minus_L,0.00390625,10000,3.60923e-08,5.99374e-11,2.21356e-08,7.84557e-08
+Example 5.3 u = 2 f eta/eta0,min_Q,0.00390625,10000,0.068267,1.91851e-05,0.0618209,0.077217
+Example 5.3 u = 2 f eta/eta0,max_L,0.00390625,10000,-0.605238,0.000174711,-0.664945,-0.549826
+Example 5.3 u = 2 f eta/eta0,max_abs_HL_over_bound,0.00390625,10000,1,9.93014e-20,1,1
+Example 5.3 u = 2 f eta/eta0,constancy_HL_minus_int_HQ_rel,0.00390625,10000,6.03572e-09,1.85384e-11,1.1955e-09,1.20471e-08
+Example 5.3 u = 2 f eta/eta0,constant_value_error_rel,0.00390625,10000,2.35269e-18,2.61985e-19,0,2.94086e-16
+Example 5.3 u = 2 f eta/eta0,min_chi,0.00390625,10000,0.00659775,2.27991e-07,0.00651789,0.00669176
+Example 5.3 u = 2 f eta/eta0,max_dchi_dt,0.00390625,10000,-0.000365967,1.80177e-07,-0.000425928,-0.000303698
+Example 5.3 u = 2 f eta/eta0,min_slack_51_left,0.00390625,10000,0.104011,7.18849e-06,0.101507,0.106994
+Example 5.3 u = 2 f eta/eta0,min_slack_51_right,0.00390625,10000,0.104011,7.18849e-06,0.101507,0.106994
+Example 5.3 u = 2 f eta/eta0,integration_by_parts_residual,0.00390625,10000,1.57751e-09,4.84524e-12,3.1246e-10,3.14865e-09
+Example 5.3 u = 2 f eta/eta0,u_identity_residual,0.00390625,10000,1.32364e-05,3.54645e-08,5.72933e-06,3.83712e-05
+Example 5.3 u = 2 f eta/eta0,min_sin_angle_Sigma,0.00390625,10000,0.447214,1.13601e-18,0.447214,0.447214
+Example 5.3 u = 2 f eta/eta0,min_uSigmaI_plus_vSigmaGamma,0.00390625,10000,0.0332328,1.08637e-07,0.0330547,0.0332373
+Example 5.3 chi primitive,min_P,0.000976562,10000,13.179,0.000749813,12.639,13.2562
+Example 5.3 chi primitive,price_identity_L_plus_eta_over_H,0.000976562,10000,4.64084e-16,4.27492e-19,4.44089e-16,6.66134e-16
+Example 5.3 chi primitive,max_int_y_chi,0.000976562,10000,0.25,2.77556e-19,0.25,0.25
+Example 5.3 chi primitive,max_int_y_u,0.000976562,10000,0.68314,2.62039e-05,0.680963,0.712602
+Example 5.3 chi primitive,min_u,0.000976562,10000,0.0208879,6.90731e-06,0.0187836,0.0234235
+Example 5.3 chi primitive,H0_error,0.000976562,10000,1.77636e-18,1.97807e-19,0,2.22045e-16
+Example 5.3 chi primitive,no_arbitrage_abs,0.000976562,10000,3.16845e-17,3.93362e-20,2.10335e-17,5.12828e-17
+Example 5.3 chi primitive,kappa_minus_one_abs,0.000976562,10000,0,0,0,0
+Example 5.3 chi primitive,log_H_reconstruction,0.000976562,10000,0.000130388,5.837e-07,2.20531e-05,0.000493947
+Example 5.3 chi primitive,log_P_reconstruction,0.000976562,10000,0.000130402,5.82003e-07,2.24655e-05,0.000490268
+Example 5.3 chi primitive,sigma_rmse,0.000976562,10000,0.219292,0.000274975,0.132915,0.350952
+Example 5.3 chi primitive,theta_rmse,0.000976562,10000,0.219577,0.000275519,0.1326,0.352736
+Example 5.3 chi primitive,sigma_minus_theta,0.000976562,10000,0.00614071,6.82463e-06,0.00391008,0.00886276
+Example 5.3 chi primitive,stock_exact,0.000976562,10000,4.80649e-16,5.26931e-19,4.44089e-16,6.66134e-16
+Example 5.3 chi primitive,commodity,0.000976562,10000,1.96521e-16,6.99921e-19,0,2.22045e-16
+Example 5.3 chi primitive,money,0.000976562,10000,4.64084e-16,4.27492e-19,4.44089e-16,6.66134e-16
+Example 5.3 chi primitive,stock,0.000976562,10000,1.42723e-09,1.33336e-12,1.04456e-09,2.17267e-09
+Example 5.3 chi primitive,stock_rmse,0.000976562,10000,9.70122e-10,4.29444e-13,8.01011e-10,1.13704e-09
+Example 5.3 chi primitive,varpi_vs_minus_L,0.000976562,10000,1.42723e-09,1.33336e-12,1.04456e-09,2.17267e-09
+Example 5.3 chi primitive,min_Q,0.000976562,10000,0.109344,1.68993e-05,0.102827,0.116461
+Example 5.3 chi primitive,max_L,0.000976562,10000,-0.696784,0.000198803,-0.769736,-0.636514
+Example 5.3 chi primitive,max_abs_HL_over_bound,0.000976562,10000,1,1.98603e-19,1,1
+Example 5.3 chi primitive,constancy_HL_minus_int_HQ_rel,0.000976562,10000,6.122e-10,8.30729e-13,2.98938e-10,8.7898e-10
+Example 5.3 chi primitive,constant_value_error_rel,0.000976562,10000,2.09335e-18,2.33106e-19,0,2.61669e-16
+Example 5.3 chi primitive,min_sin_angle_Sigma,0.000976562,10000,0.447214,1.11018e-18,0.447214,0.447214
+Example 5.3 chi primitive,min_uSigmaI_plus_vSigmaGamma,0.000976562,10000,0.0332297,1.24355e-07,0.033055,0.0332373
+Example 5.3 u = f + offset + eps t,min_P,0.000976562,10000,13.857,0.00191541,12.915,14.1399
+Example 5.3 u = f + offset + eps t,price_identity_L_plus_eta_over_H,0.000976562,10000,4.51716e-16,2.81262e-19,3.33067e-16,5.55112e-16
+Example 5.3 u = f + offset + eps t,max_int_y_chi,0.000976562,10000,0.2,2.77556e-19,0.2,0.2
+Example 5.3 u = f + offset + eps t,max_int_y_u,0.000976562,10000,0.252,1.11022e-18,0.252,0.252
+Example 5.3 u = f + offset + eps t,min_u,0.000976562,10000,0.0102262,0,0.0102262,0.0102262
+Example 5.3 u = f + offset + eps t,H0_error,0.000976562,10000,1.77636e-18,1.97807e-19,0,2.22045e-16
+Example 5.3 u = f + offset + eps t,no_arbitrage_abs,0.000976562,10000,3.30399e-17,4.02897e-20,2.19009e-17,5.11743e-17
+Example 5.3 u = f + offset + eps t,kappa_minus_one_abs,0.000976562,10000,0,0,0,0
+Example 5.3 u = f + offset + eps t,log_H_reconstruction,0.000976562,10000,0.000130388,5.837e-07,2.20531e-05,0.000493947
+Example 5.3 u = f + offset + eps t,log_P_reconstruction,0.000976562,10000,0.000130652,5.83628e-07,2.36098e-05,0.000494204
+Example 5.3 u = f + offset + eps t,sigma_rmse,0.000976562,10000,0.219181,0.000274341,0.133594,0.349143
+Example 5.3 u = f + offset + eps t,theta_rmse,0.000976562,10000,0.219577,0.000275519,0.1326,0.352736
+Example 5.3 u = f + offset + eps t,sigma_minus_theta,0.000976562,10000,0.0117264,1.10421e-05,0.00793097,0.016163
+Example 5.3 u = f + offset + eps t,stock_exact,0.000976562,10000,4.57578e-16,3.63058e-19,4.44089e-16,6.66134e-16
+Example 5.3 u = f + offset + eps t,commodity,0.000976562,10000,2.00617e-16,6.52062e-19,0,2.22045e-16
+Example 5.3 u = f + offset + eps t,money,0.000976562,10000,4.51716e-16,2.81262e-19,3.33067e-16,5.55112e-16
+Example 5.3 u = f + offset + eps t,stock,0.000976562,10000,1.83168e-14,4.3832e-17,7.99361e-15,4.95159e-14
+Example 5.3 u = f + offset + eps t,stock_rmse,0.000976562,10000,7.23031e-15,1.07917e-17,3.83424e-15,1.25155e-14
+Example 5.3 u = f + offset + eps t,varpi_vs_minus_L,0.000976562,10000,1.83163e-14,4.38247e-17,7.73706e-15,4.97299e-14
+Example 5.3 u = f + offset + eps t,min_Q,0.000976562,10000,0.0522421,1.17143e-05,0.0472632,0.0544399
+Example 5.3 u = f + offset + eps t,max_L,0.000976562,10000,-0.641503,0.000149855,-0.678857,-0.589897
+Example 5.3 u = f + offset + eps t,max_abs_HL_over_bound,0.000976562,10000,1,9.93014e-20,1,1
+Example 5.3 u = f + offset + eps t,constancy_HL_minus_int_HQ_rel,0.000976562,10000,7.25982e-16,1.14955e-18,5.25597e-16,1.32339e-15
+Example 5.3 u = f + offset + eps t,constant_value_error_rel,0.000976562,10000,2.35269e-18,2.61985e-19,0,2.94086e-16
+Example 5.3 u = f + offset + eps t,min_chi,0.000976562,10000,0.00704776,1.12152e-07,0.00700797,0.00709334
+Example 5.3 u = f + offset + eps t,max_dchi_dt,0.000976562,10000,-0.000161865,2.49862e-08,-0.000164465,-0.000142875
+Example 5.3 u = f + offset + eps t,min_slack_51_left,0.000976562,10000,0.05,1.38778e-19,0.05,0.05
+Example 5.3 u = f + offset + eps t,min_slack_51_right,0.000976562,10000,0.111104,5.60496e-06,0.109139,0.113414
+Example 5.3 u = f + offset + eps t,integration_by_parts_residual,0.000976562,10000,2.48287e-11,8.71601e-14,5.21944e-12,5.46216e-11
+Example 5.3 u = f + offset + eps t,u_identity_residual,0.000976562,10000,1.65833e-06,3.83084e-09,7.08111e-07,4.09072e-06
+Example 5.3 u = f + offset + eps t,min_sin_angle_Sigma,0.000976562,10000,0.447214,1.11018e-18,0.447214,0.447214
+Example 5.3 u = f + offset + eps t,min_uSigmaI_plus_vSigmaGamma,0.000976562,10000,0.0332297,1.24355e-07,0.033055,0.0332373
+Example 5.3 u = 2 f eta/eta0,min_P,0.000976562,10000,13.9638,0.00141626,13.1378,14.1399
+Example 5.3 u = 2 f eta/eta0,price_identity_L_plus_eta_over_H,0.000976562,10000,4.48874e-16,2.25467e-19,4.44089e-16,5.55112e-16
+Example 5.3 u = 2 f eta/eta0,max_int_y_chi,0.000976562,10000,0.2,2.77556e-19,0.2,0.2
+Example 5.3 u = 2 f eta/eta0,max_int_y_u,0.000976562,10000,0.4,5.55112e-19,0.4,0.4
+Example 5.3 u = 2 f eta/eta0,min_u,0.000976562,10000,0.0131955,4.55701e-07,0.0130358,0.0133834
+Example 5.3 u = 2 f eta/eta0,H0_error,0.000976562,10000,1.77636e-18,1.97807e-19,0,2.22045e-16
+Example 5.3 u = 2 f eta/eta0,no_arbitrage_abs,0.000976562,10000,3.24004e-17,4.10875e-20,2.05998e-17,5.20417e-17
+Example 5.3 u = 2 f eta/eta0,kappa_minus_one_abs,0.000976562,10000,0,0,0,0
+Example 5.3 u = 2 f eta/eta0,log_H_reconstruction,0.000976562,10000,0.000130388,5.837e-07,2.20531e-05,0.000493947
+Example 5.3 u = 2 f eta/eta0,log_P_reconstruction,0.000976562,10000,0.00013052,5.83102e-07,2.29328e-05,0.000492996
+Example 5.3 u = 2 f eta/eta0,sigma_rmse,0.000976562,10000,0.219204,0.000274564,0.13331,0.349742
+Example 5.3 u = 2 f eta/eta0,theta_rmse,0.000976562,10000,0.219577,0.000275519,0.1326,0.352736
+Example 5.3 u = 2 f eta/eta0,sigma_minus_theta,0.000976562,10000,0.00964109,9.10736e-06,0.00650714,0.0132911
+Example 5.3 u = 2 f eta/eta0,stock_exact,0.000976562,10000,4.51839e-16,2.83331e-19,4.44089e-16,6.66134e-16
+Example 5.3 u = 2 f eta/eta0,commodity,0.000976562,10000,2.00584e-16,6.51858e-19,0,2.22045e-16
+Example 5.3 u = 2 f eta/eta0,money,0.000976562,10000,4.48874e-16,2.25467e-19,4.44089e-16,5.55112e-16
+Example 5.3 u = 2 f eta/eta0,stock,0.000976562,10000,1.64544e-09,1.64181e-12,1.18089e-09,2.51157e-09
+Example 5.3 u = 2 f eta/eta0,stock_rmse,0.000976562,10000,1.12206e-09,6.25129e-13,8.98487e-10,1.34199e-09
+Example 5.3 u = 2 f eta/eta0,varpi_vs_minus_L,0.000976562,10000,1.64544e-09,1.64181e-12,1.18089e-09,2.51157e-09
+Example 5.3 u = 2 f eta/eta0,min_Q,0.000976562,10000,0.0682295,1.91701e-05,0.0618238,0.0772047
+Example 5.3 u = 2 f eta/eta0,max_L,0.000976562,10000,-0.604933,0.000174279,-0.664789,-0.549847
+Example 5.3 u = 2 f eta/eta0,max_abs_HL_over_bound,0.000976562,10000,1,9.93014e-20,1,1
+Example 5.3 u = 2 f eta/eta0,constancy_HL_minus_int_HQ_rel,0.000976562,10000,3.7949e-10,1.15709e-12,7.76567e-11,7.52656e-10
+Example 5.3 u = 2 f eta/eta0,constant_value_error_rel,0.000976562,10000,2.35269e-18,2.61985e-19,0,2.94086e-16
+Example 5.3 u = 2 f eta/eta0,min_chi,0.000976562,10000,0.00659774,2.27851e-07,0.00651791,0.00669169
+Example 5.3 u = 2 f eta/eta0,max_dchi_dt,0.000976562,10000,-0.000365389,1.80138e-07,-0.000425842,-0.000303255
+Example 5.3 u = 2 f eta/eta0,min_slack_51_left,0.000976562,10000,0.10401,7.18407e-06,0.101507,0.106992
+Example 5.3 u = 2 f eta/eta0,min_slack_51_right,0.000976562,10000,0.10401,7.18407e-06,0.101507,0.106992
+Example 5.3 u = 2 f eta/eta0,integration_by_parts_residual,0.000976562,10000,9.91844e-11,3.0242e-13,2.02965e-11,1.96716e-10
+Example 5.3 u = 2 f eta/eta0,u_identity_residual,0.000976562,10000,4.15738e-06,9.38451e-09,2.02663e-06,1.04529e-05
+Example 5.3 u = 2 f eta/eta0,min_sin_angle_Sigma,0.000976562,10000,0.447214,1.11018e-18,0.447214,0.447214
+Example 5.3 u = 2 f eta/eta0,min_uSigmaI_plus_vSigmaGamma,0.000976562,10000,0.0332297,1.24355e-07,0.033055,0.0332373

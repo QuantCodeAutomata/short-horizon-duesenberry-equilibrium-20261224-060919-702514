@@ -1,0 +1,19 @@
+case,quantity,order
+Example 5.3 chi primitive,log_H_reconstruction,0.519178
+Example 5.3 chi primitive,log_P_reconstruction,0.521896
+Example 5.3 chi primitive,sigma_rmse,0.501621
+Example 5.3 chi primitive,theta_rmse,0.508501
+Example 5.3 chi primitive,stock,2.30568
+Example 5.3 chi primitive,constancy_HL_minus_int_HQ_rel,1.99776
+Example 5.3 u = f + offset + eps t,log_H_reconstruction,0.519178
+Example 5.3 u = f + offset + eps t,log_P_reconstruction,0.527761
+Example 5.3 u = f + offset + eps t,sigma_rmse,0.4988
+Example 5.3 u = f + offset + eps t,theta_rmse,0.508501
+Example 5.3 u = f + offset + eps t,u_identity_residual,0.846798
+Example 5.3 u = 2 f eta/eta0,log_H_reconstruction,0.519178
+Example 5.3 u = 2 f eta/eta0,log_P_reconstruction,0.524138
+Example 5.3 u = 2 f eta/eta0,sigma_rmse,0.499403
+Example 5.3 u = 2 f eta/eta0,theta_rmse,0.508501
+Example 5.3 u = 2 f eta/eta0,stock,2.29244
+Example 5.3 u = 2 f eta/eta0,constancy_HL_minus_int_HQ_rel,1.99386
+Example 5.3 u = 2 f eta/eta0,u_identity_residual,0.813801

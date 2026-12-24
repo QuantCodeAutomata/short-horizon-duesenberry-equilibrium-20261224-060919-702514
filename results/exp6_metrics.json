@@ -1,0 +1,6 @@
+{
+  "n_paths": 10000,
+  "finest_dt": 0.0009765625,
+  "runtime_seconds": 599.2,
+  "peak_memory_mb": 526
+}

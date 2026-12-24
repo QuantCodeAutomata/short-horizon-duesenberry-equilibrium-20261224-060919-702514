@@ -1,0 +1,13 @@
+case,quantity,horizon,mean,min,max,n
+Example 5.3 chi primitive,int_HQ_over_target_minus_1,250,5.33039e-06,5.16304e-06,5.46269e-06,5000
+Example 5.3 chi primitive,chi_negative,250,0,0,0,1000
+Example 5.3 chi primitive,first_negative_chi_time,250,,,,0
+Example 5.3 chi primitive,eta_T_over_eta_0,250,1.07026e-06,7.6149e-07,1.554e-06,1000
+Example 5.3 u = f + offset + eps t,int_HQ_over_target_minus_1,250,0.381899,0.256301,0.527959,5000
+Example 5.3 u = f + offset + eps t,chi_negative,250,1,1,1,1000
+Example 5.3 u = f + offset + eps t,first_negative_chi_time,250,21.2473,19.8,22.75,1000
+Example 5.3 u = f + offset + eps t,eta_T_over_eta_0,250,1.07026e-06,7.6149e-07,1.554e-06,1000
+Example 5.3 u = 2 f eta/eta0,int_HQ_over_target_minus_1,250,3.03144e-06,2.80371e-06,3.20203e-06,5000
+Example 5.3 u = 2 f eta/eta0,chi_negative,250,0,0,0,1000
+Example 5.3 u = 2 f eta/eta0,first_negative_chi_time,250,,,,0
+Example 5.3 u = 2 f eta/eta0,eta_T_over_eta_0,250,1.07026e-06,7.6149e-07,1.554e-06,1000
