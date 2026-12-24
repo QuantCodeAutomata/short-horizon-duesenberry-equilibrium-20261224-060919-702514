@@ -7,6 +7,7 @@ the aggregate identities of Corollary 3.9. Run: python -m exp.exp2_optimal_polic
 
 import resource
 import time
+from collections.abc import Iterator
 
 import matplotlib.pyplot as plt
 import numpy as np
@@ -24,87 +25,110 @@ Q_LEVEL = np.asarray(config.TYPE_ENDOWMENT)
 MASS = np.asarray(config.TYPE_WEIGHTS)
 
 
-def paths(dt: float) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
-    """(t, dW, H) on the pathwise grid; the last axis broadcasts over types."""
-    steps = int(round(config.E2_PATHWISE_HORIZON / dt))
-    dw = brownian_increments((config.SEED, 20), config.E2_PATHWISE_PATHS, steps, 1, dt)
-    t = (np.arange(steps + 1) * dt)[:, None, None]
-    return t, dw, state_price(t, cumulative_sum(dw))
+def increments(dt: float) -> np.ndarray:
+    """Brownian increments of all pathwise paths, aggregated from the finest grid."""
+    fine_dt = 2.0 ** -max(config.E2_DT_EXPONENTS)
+    fine = brownian_increments(
+        (config.SEED, 20), config.E2_PATHWISE_PATHS,
+        int(round(config.E2_PATHWISE_HORIZON / fine_dt)), 1, fine_dt)
+    stride = int(round(dt / fine_dt))
+    return fine.reshape(-1, stride, *fine.shape[1:]).sum(axis=1)
+
+
+def path_chunks(dt: float) -> Iterator[tuple[np.ndarray, np.ndarray, np.ndarray]]:
+    """Yield (t, dW, H) for consecutive path chunks; the last axis broadcasts over types."""
+    dw_all = increments(dt)
+    t = (np.arange(dw_all.shape[0] + 1) * dt)[:, None, None]
+    for start in range(0, config.E2_PATHWISE_PATHS, config.E2_PATHWISE_CHUNK):
+        dw = dw_all[:, start : start + config.E2_PATHWISE_CHUNK]
+        yield t, dw, state_price(t, cumulative_sum(dw))
 
 
 def identity_study() -> list[dict]:
     """Pathwise residuals of identities (13), (15), (22) for both endowment structures."""
     kappa = smooth_market_kappa()
     rows = []
-    fine_dt = 2.0 ** -max(config.E2_DT_EXPONENTS)
-    fine = brownian_increments(
-        (config.SEED, 20), config.E2_PATHWISE_PATHS,
-        int(round(config.E2_PATHWISE_HORIZON / fine_dt)), 1, fine_dt)
     for exponent in config.E2_DT_EXPONENTS:
-        stride = 2 ** (max(config.E2_DT_EXPONENTS) - exponent)
         dt = 2.0**-exponent
-        dw = fine.reshape(-1, stride, *fine.shape[1:]).sum(axis=1)
-        t = (np.arange(dw.shape[0] + 1) * dt)[:, None, None]
-        H = state_price(t, cumulative_sum(dw))
-        for kind in ENDOWMENT_KINDS:
-            Q, L, varpi = endowment(kind, t, H, Q_LEVEL)
-            income_residual = financing_residual(t, dw, L, 0.0 * Q, Q, -varpi)
-            for alpha, beta in config.E2_PREFERENCES:
-                gamma = policy.impatience(alpha, beta)
-                xi, c, pi = policy.consumption_policy(H, L, varpi, Y, gamma * t, gamma, kappa)
-                account = xi - L
-                budget = H * account + cumulative_trapezoid(H * c, dt) - Y
-                financing = financing_residual(t, dw, xi, c, Q, pi)
-                deflated = deflated_residual(t, dw, H, xi, c, Q, pi)
-                values = {
-                    "financing identity (13)": np.abs(financing).max(axis=0),
-                    "income claim identity": np.abs(income_residual).max(axis=0),
-                    "deflated identity (15)": np.abs(deflated).max(axis=0),
-                    "budget identity (22)": np.abs(budget).max(axis=0),
-                    "martingale integrand H(pi_C sigma - xi_C theta)": np.abs(
-                        H * ((pi + varpi) * config.STOCK_VOL - account * config.THETA)
-                    ).max(axis=0),
-                }
-                for name, value in values.items():
-                    rows.append({"endowment": kind, "alpha": alpha, "beta": beta, "dt": dt,
-                                 "quantity": name, "mean_over_paths": value.mean(),
-                                 "max_over_paths": value.max()})
+        residuals: dict[tuple, list[np.ndarray]] = {}
+        for t, dw, H in path_chunks(dt):
+            for kind in ENDOWMENT_KINDS:
+                Q, L, varpi = endowment(kind, t, H, Q_LEVEL)
+                income_residual = financing_residual(t, dw, L, 0.0 * Q, Q, -varpi)
+                for alpha, beta in config.E2_PREFERENCES:
+                    gamma = policy.impatience(alpha, beta)
+                    xi, c, pi = policy.consumption_policy(
+                        H, L, varpi, Y, gamma * t, gamma, kappa)
+                    account = xi - L
+                    budget = H * account + cumulative_trapezoid(H * c, dt) - Y
+                    financing = financing_residual(t, dw, xi, c, Q, pi)
+                    deflated = deflated_residual(t, dw, H, xi, c, Q, pi)
+                    values = {
+                        "financing identity (13)": np.abs(financing).max(axis=0),
+                        "income claim identity": np.abs(income_residual).max(axis=0),
+                        "deflated identity (15)": np.abs(deflated).max(axis=0),
+                        "budget identity (22)": np.abs(budget).max(axis=0),
+                        "martingale integrand H(pi_C sigma - xi_C theta)": np.abs(
+                            H * ((pi + varpi) * config.STOCK_VOL - account * config.THETA)
+                        ).max(axis=0),
+                    }
+                    for name, value in values.items():
+                        residuals.setdefault((kind, alpha, beta, name), []).append(value)
+        for (kind, alpha, beta, name), parts in residuals.items():
+            value = np.concatenate(parts)
+            rows.append({"endowment": kind, "alpha": alpha, "beta": beta, "dt": dt,
+                         "quantity": name, "mean_over_paths": value.mean(),
+                         "max_over_paths": value.max()})
     return rows
 
 
 def tameness_and_aggregates() -> tuple[list[dict], list[dict]]:
     """Admissibility, state-tameness and the Corollary 3.9 aggregates on the finest grid."""
     dt = 2.0 ** -max(config.E2_DT_EXPONENTS)
-    t, _, H = paths(dt)
     kappa = smooth_market_kappa()
+    minima: dict[tuple, list[tuple]] = {}
+    residuals: dict[tuple, np.ndarray] = {}
+    for t, _, H in path_chunks(dt):
+        for kind in ENDOWMENT_KINDS:
+            Q, L, varpi = endowment(kind, t, H, Q_LEVEL)
+            for alpha, beta in config.E2_PREFERENCES:
+                key = (kind, alpha, beta)
+                gamma = policy.impatience(alpha, beta)
+                xi, c, pi = policy.consumption_policy(H, L, varpi, Y, gamma * t, gamma, kappa)
+                minima.setdefault(key, []).append(
+                    ((xi - L).min(), (H * xi).min(), (H * L).min(axis=(0, 2))))
+                eta = np.exp(-gamma * t[..., 0]) * np.sum(MASS * Y)
+                Hm, mass_L = H[..., 0], L @ MASS
+                d_eta = np.gradient(eta, dt, axis=0, edge_order=2)
+                worst = np.array([
+                    np.abs((xi @ MASS - mass_L) * Hm / eta - 1).max(),
+                    np.abs((c @ MASS) * Hm / (gamma * eta) - 1).max(),
+                    np.abs((c @ MASS) * Hm / (-d_eta) - 1).max(),
+                    np.abs(pi @ MASS - (eta * kappa / Hm - varpi @ MASS)).max(),
+                ])
+                residuals[key] = np.maximum(residuals.get(key, 0.0), worst)
     tameness, aggregates = [], []
-    for kind in ENDOWMENT_KINDS:
-        Q, L, varpi = endowment(kind, t, H, Q_LEVEL)
-        for alpha, beta in config.E2_PREFERENCES:
-            gamma = policy.impatience(alpha, beta)
-            xi, c, pi = policy.consumption_policy(H, L, varpi, Y, gamma * t, gamma, kappa)
-            running_min = (H * L).min(axis=(0, 2))
-            tameness.append({
-                "endowment": kind, "alpha": alpha, "beta": beta,
-                "min_xi_minus_L": (xi - L).min(),
-                "min_H_xi": (H * xi).min(),
-                "min_H_L_first_10pct_paths": running_min[: running_min.size // 10].min(),
-                "min_H_L_all_paths": running_min.min(),
-                "H_L_uniform_lower_bound": (
-                    -Q_LEVEL.max() / config.ENDOWMENT_DECAY if kind == "state_price"
-                    else -np.inf),
-            })
-            eta = np.exp(-gamma * t[..., 0]) * np.sum(MASS * Y)
-            Hm, mass_L = H[..., 0], L @ MASS
-            d_eta = np.gradient(eta, dt, axis=0, edge_order=2)
-            aggregates.append({
-                "endowment": kind, "alpha": alpha, "beta": beta,
-                "xi_minus_L_vs_eta_over_H": np.abs((xi @ MASS - mass_L) * Hm / eta - 1).max(),
-                "c_vs_gamma_eta_over_H": np.abs((c @ MASS) * Hm / (gamma * eta) - 1).max(),
-                "c_vs_numerical_minus_deta_over_H": np.abs((c @ MASS) * Hm / (-d_eta) - 1).max(),
-                "pi_vs_eta_kappa_over_H_minus_varpi": np.abs(
-                    pi @ MASS - (eta * kappa / Hm - varpi @ MASS)).max(),
-            })
+    for (kind, alpha, beta), parts in minima.items():
+        account_min, wealth_min, claim_min = zip(*parts)
+        running_min = np.concatenate(claim_min)
+        tameness.append({
+            "endowment": kind, "alpha": alpha, "beta": beta,
+            "min_xi_minus_L": min(account_min),
+            "min_H_xi": min(wealth_min),
+            "min_H_L_first_10pct_paths": running_min[: running_min.size // 10].min(),
+            "min_H_L_all_paths": running_min.min(),
+            "H_L_uniform_lower_bound": (
+                -Q_LEVEL.max() / config.ENDOWMENT_DECAY if kind == "state_price"
+                else -np.inf),
+        })
+    for (kind, alpha, beta), worst in residuals.items():
+        aggregates.append({
+            "endowment": kind, "alpha": alpha, "beta": beta,
+            "xi_minus_L_vs_eta_over_H": worst[0],
+            "c_vs_gamma_eta_over_H": worst[1],
+            "c_vs_numerical_minus_deta_over_H": worst[2],
+            "pi_vs_eta_kappa_over_H_minus_varpi": worst[3],
+        })
     return tameness, aggregates
 
 

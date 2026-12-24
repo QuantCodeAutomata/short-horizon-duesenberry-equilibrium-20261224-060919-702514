@@ -65,6 +65,7 @@ E2_MC_PATHS = 200000  # paths for budget and utility estimates (-); not specifie
 E2_MC_STEPS = 200  # time steps per horizon for time integrals; not specified in the paper
 E2_CHUNK = 10000  # paths processed per chunk (-); memory control
 E2_PATHWISE_PATHS = 2000  # paths for pathwise identity studies (-); not specified in the paper
+E2_PATHWISE_CHUNK = 250  # pathwise paths processed per chunk (-); memory control
 E2_DT_EXPONENTS = (6, 8, 10, 12)  # dt = 2^-k for identity (13); not specified in the paper
 E2_PATHWISE_HORIZON = 1.0  # horizon of the pathwise studies (years); not specified in the paper
 # (stock multiple m, consumption multiple lambda) of proportional strategies; not specified
