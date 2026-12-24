@@ -1,0 +1,376 @@
+population,quantity,dt,n_paths,n_types,mean_over_paths,max_over_paths
+discrete,flow (on-mesh),0.015625,1000,4,0,0
+discrete,strong_error (on-mesh),0.015625,1000,4,0.00420498,0.00583456
+discrete,weight_cocycle (on-mesh),0.015625,1000,4,2.06835e-16,4.44089e-16
+discrete,kernel_cocycle (on-mesh),0.015625,1000,4,2.06724e-16,4.44089e-16
+discrete,indicator_mismatch (on-mesh),0.015625,1000,4,0,0
+discrete,measure_cocycle (on-mesh),0.015625,1000,4,8.64864e-17,3.33067e-16
+discrete,flow (off-mesh),0.015625,1000,4,0.000726872,0.0022748
+discrete,strong_error (off-mesh),0.015625,1000,4,0.00412649,0.00562218
+discrete,weight_cocycle (off-mesh),0.015625,1000,4,5.20235e-05,0.000204975
+discrete,kernel_cocycle (off-mesh),0.015625,1000,4,0.00742488,1.06683
+discrete,indicator_mismatch (off-mesh),0.015625,1000,4,0.000583333,0.0833333
+discrete,measure_cocycle (off-mesh),0.015625,1000,4,0.00183131,0.266725
+discrete,restart identity Eq.6 (on-mesh),0.015625,1000,4,3.35981e-17,1.11022e-16
+discrete,restart identity Eq.6 (off-mesh),0.015625,1000,4,0.000314647,0.00103266
+discrete,Eq.7 ito_residual,0.015625,1000,4,0.000850109,0.00275329
+discrete,Eq.7 stochastic_term,0.015625,1000,4,0.101307,0.301168
+discrete,Eq.7 covariation_error,0.015625,1000,4,0.0151159,0.0519871
+discrete,Eq.7 covariation_size,0.015625,1000,4,0.0866849,0.0909763
+discrete,Prop.2.9 semimartingale_residual,0.015625,1000,4,0.000422473,0.00157708
+discrete,Prop.2.9 drift_error,0.015625,1000,4,0.000323991,0.0014414
+discrete,Prop.2.9 drift_size,0.015625,1000,4,0.598223,0.622361
+discrete,Prop.2.9 diffusion_error,0.015625,1000,4,0.0481853,0.176886
+discrete,Prop.2.9 diffusion_size,0.015625,1000,4,0.219208,0.274472
+discrete,Cor.2.10 restarted aggregate (on-mesh),0.015625,1000,4,4.76064e-16,1.33227e-15
+discrete,Cor.2.10 restarted aggregate (off-mesh),0.015625,1000,4,0.00211288,0.00835747
+discrete,flow (on-mesh),0.0078125,1000,4,0,0
+discrete,strong_error (on-mesh),0.0078125,1000,4,0.00207984,0.00311232
+discrete,weight_cocycle (on-mesh),0.0078125,1000,4,2.08722e-16,4.44089e-16
+discrete,kernel_cocycle (on-mesh),0.0078125,1000,4,2.08722e-16,4.44089e-16
+discrete,indicator_mismatch (on-mesh),0.0078125,1000,4,0,0
+discrete,measure_cocycle (on-mesh),0.0078125,1000,4,9.00946e-17,4.44089e-16
+discrete,flow (off-mesh),0.0078125,1000,4,0.000288959,0.000943901
+discrete,strong_error (off-mesh),0.0078125,1000,4,0.00206108,0.00284924
+discrete,weight_cocycle (off-mesh),0.0078125,1000,4,2.05228e-05,7.28449e-05
+discrete,kernel_cocycle (off-mesh),0.0078125,1000,4,0.00321866,1.06752
+discrete,indicator_mismatch (off-mesh),0.0078125,1000,4,0.00025,0.0833333
+discrete,measure_cocycle (off-mesh),0.0078125,1000,4,0.000814187,0.26689
+discrete,restart identity Eq.6 (on-mesh),0.0078125,1000,4,3.2252e-17,1.11022e-16
+discrete,restart identity Eq.6 (off-mesh),0.0078125,1000,4,0.000197668,0.000641883
+discrete,Eq.7 ito_residual,0.0078125,1000,4,0.000536135,0.0018145
+discrete,Eq.7 stochastic_term,0.0078125,1000,4,0.103061,0.301295
+discrete,Eq.7 covariation_error,0.0078125,1000,4,0.0104706,0.0384958
+discrete,Eq.7 covariation_size,0.0078125,1000,4,0.0867068,0.0910033
+discrete,Prop.2.9 semimartingale_residual,0.0078125,1000,4,0.000213807,0.000788986
+discrete,Prop.2.9 drift_error,0.0078125,1000,4,0.000161723,0.000717143
+discrete,Prop.2.9 drift_size,0.0078125,1000,4,0.596773,0.621242
+discrete,Prop.2.9 diffusion_error,0.0078125,1000,4,0.0331564,0.105094
+discrete,Prop.2.9 diffusion_size,0.0078125,1000,4,0.219155,0.274513
+discrete,Cor.2.10 restarted aggregate (on-mesh),0.0078125,1000,4,5.09592e-16,1.33227e-15
+discrete,Cor.2.10 restarted aggregate (off-mesh),0.0078125,1000,4,0.00183909,0.00693065
+discrete,flow (on-mesh),0.00390625,1000,4,0,0
+discrete,strong_error (on-mesh),0.00390625,1000,4,0.0010281,0.00146963
+discrete,weight_cocycle (on-mesh),0.00390625,1000,4,2.10054e-16,4.44089e-16
+discrete,kernel_cocycle (on-mesh),0.00390625,1000,4,2.09943e-16,4.44089e-16
+discrete,indicator_mismatch (on-mesh),0.00390625,1000,4,0,0
+discrete,measure_cocycle (on-mesh),0.00390625,1000,4,8.90399e-17,3.33067e-16
+discrete,flow (off-mesh),0.00390625,1000,4,0.000180258,0.000526539
+discrete,strong_error (off-mesh),0.00390625,1000,4,0.00102753,0.00156646
+discrete,weight_cocycle (off-mesh),0.00390625,1000,4,1.29151e-05,5.33839e-05
+discrete,kernel_cocycle (off-mesh),0.00390625,1000,4,0.00102991,1.01703
+discrete,indicator_mismatch (off-mesh),0.00390625,1000,4,8.33333e-05,0.0833333
+discrete,measure_cocycle (off-mesh),0.00390625,1000,4,0.000416009,0.406801
+discrete,restart identity Eq.6 (on-mesh),0.00390625,1000,4,3.27585e-17,1.11022e-16
+discrete,restart identity Eq.6 (off-mesh),0.00390625,1000,4,8.29264e-05,0.000310767
+discrete,Eq.7 ito_residual,0.00390625,1000,4,0.000348354,0.00124398
+discrete,Eq.7 stochastic_term,0.00390625,1000,4,0.104386,0.301163
+discrete,Eq.7 covariation_error,0.00390625,1000,4,0.00730867,0.0237296
+discrete,Eq.7 covariation_size,0.00390625,1000,4,0.0867179,0.0910168
+discrete,Prop.2.9 semimartingale_residual,0.00390625,1000,4,0.000108065,0.000394451
+discrete,Prop.2.9 drift_error,0.00390625,1000,4,8.07828e-05,0.000358519
+discrete,Prop.2.9 drift_size,0.00390625,1000,4,0.596047,0.620549
+discrete,Prop.2.9 diffusion_error,0.00390625,1000,4,0.0236391,0.0763923
+discrete,Prop.2.9 diffusion_size,0.00390625,1000,4,0.219131,0.274469
+discrete,Cor.2.10 restarted aggregate (on-mesh),0.00390625,1000,4,5.78759e-16,1.77636e-15
+discrete,Cor.2.10 restarted aggregate (off-mesh),0.00390625,1000,4,0.00110816,0.00456337
+discrete,flow (on-mesh),0.00195312,1000,4,0,0
+discrete,strong_error (on-mesh),0.00195312,1000,4,0.00050652,0.000696829
+discrete,weight_cocycle (on-mesh),0.00195312,1000,4,2.16382e-16,4.44089e-16
+discrete,kernel_cocycle (on-mesh),0.00195312,1000,4,2.16271e-16,4.44089e-16
+discrete,indicator_mismatch (on-mesh),0.00195312,1000,4,0,0
+discrete,measure_cocycle (on-mesh),0.00195312,1000,4,9.21485e-17,3.33067e-16
+discrete,flow (off-mesh),0.00195312,1000,4,7.67006e-05,0.000224449
+discrete,strong_error (off-mesh),0.00195312,1000,4,0.00050445,0.00070702
+discrete,weight_cocycle (off-mesh),0.00195312,1000,4,5.50947e-06,2.26244e-05
+discrete,kernel_cocycle (off-mesh),0.00195312,1000,4,0.00102253,1.01703
+discrete,indicator_mismatch (off-mesh),0.00195312,1000,4,8.33333e-05,0.0833333
+discrete,measure_cocycle (off-mesh),0.00195312,1000,4,0.00041075,0.406809
+discrete,restart identity Eq.6 (on-mesh),0.00195312,1000,4,3.20993e-17,1.11022e-16
+discrete,restart identity Eq.6 (off-mesh),0.00195312,1000,4,4.93582e-05,0.000169002
+discrete,Eq.7 ito_residual,0.00195312,1000,4,0.00024239,0.00105164
+discrete,Eq.7 stochastic_term,0.00195312,1000,4,0.105323,0.301188
+discrete,Eq.7 covariation_error,0.00195312,1000,4,0.00521564,0.0170391
+discrete,Eq.7 covariation_size,0.00195312,1000,4,0.0867232,0.0910256
+discrete,Prop.2.9 semimartingale_residual,0.00195312,1000,4,5.44578e-05,0.000197187
+discrete,Prop.2.9 drift_error,0.00195312,1000,4,4.03648e-05,0.000179194
+discrete,Prop.2.9 drift_size,0.00195312,1000,4,0.595683,0.620206
+discrete,Prop.2.9 diffusion_error,0.00195312,1000,4,0.0168716,0.0739916
+discrete,Prop.2.9 diffusion_size,0.00195312,1000,4,0.219119,0.274461
+discrete,Cor.2.10 restarted aggregate (on-mesh),0.00195312,1000,4,6.60139e-16,1.9984e-15
+discrete,Cor.2.10 restarted aggregate (off-mesh),0.00195312,1000,4,0.000895554,0.00355886
+discrete,flow (on-mesh),0.000976562,1000,4,0,0
+discrete,strong_error (on-mesh),0.000976562,1000,4,0.000245369,0.00037452
+discrete,weight_cocycle (on-mesh),0.000976562,1000,4,2.23377e-16,6.66134e-16
+discrete,kernel_cocycle (on-mesh),0.000976562,1000,4,2.22933e-16,6.66134e-16
+discrete,indicator_mismatch (on-mesh),0.000976562,1000,4,0,0
+discrete,measure_cocycle (on-mesh),0.000976562,1000,4,9.04277e-17,3.33067e-16
+discrete,flow (off-mesh),0.000976562,1000,4,4.58013e-05,0.000139704
+discrete,strong_error (off-mesh),0.000976562,1000,4,0.000244682,0.000359455
+discrete,weight_cocycle (off-mesh),0.000976562,1000,4,3.28411e-06,1.30098e-05
+discrete,kernel_cocycle (off-mesh),0.000976562,1000,4,0.00102031,1.01703
+discrete,indicator_mismatch (off-mesh),0.000976562,1000,4,8.33333e-05,0.0833333
+discrete,measure_cocycle (off-mesh),0.000976562,1000,4,0.000409153,0.406809
+discrete,restart identity Eq.6 (on-mesh),0.000976562,1000,4,3.42226e-17,1.11022e-16
+discrete,restart identity Eq.6 (off-mesh),0.000976562,1000,4,1.93982e-05,6.44976e-05
+discrete,Eq.7 ito_residual,0.000976562,1000,4,0.000171763,0.000682272
+discrete,Eq.7 stochastic_term,0.000976562,1000,4,0.105966,0.301219
+discrete,Eq.7 covariation_error,0.000976562,1000,4,0.00378956,0.0118509
+discrete,Eq.7 covariation_size,0.000976562,1000,4,0.0867259,0.0910297
+discrete,Prop.2.9 semimartingale_residual,0.000976562,1000,4,2.73742e-05,9.86536e-05
+discrete,Prop.2.9 drift_error,0.000976562,1000,4,2.01772e-05,8.96069e-05
+discrete,Prop.2.9 drift_size,0.000976562,1000,4,0.595501,0.620045
+discrete,Prop.2.9 diffusion_error,0.000976562,1000,4,0.0117496,0.0402606
+discrete,Prop.2.9 diffusion_size,0.000976562,1000,4,0.219113,0.274444
+discrete,Cor.2.10 restarted aggregate (on-mesh),0.000976562,1000,4,7.87037e-16,2.22045e-15
+discrete,Cor.2.10 restarted aggregate (off-mesh),0.000976562,1000,4,0.000515865,0.00231713
+continuous,flow (on-mesh),0.015625,1000,64,0,0
+continuous,strong_error (on-mesh),0.015625,1000,64,0.00845714,0.0103066
+continuous,weight_cocycle (on-mesh),0.015625,1000,64,2.31037e-16,4.44089e-16
+continuous,kernel_cocycle (on-mesh),0.015625,1000,64,2.25264e-16,4.44089e-16
+continuous,indicator_mismatch (on-mesh),0.015625,1000,64,0,0
+continuous,measure_cocycle (on-mesh),0.015625,1000,64,8.97004e-17,4.45993e-16
+continuous,flow (off-mesh),0.015625,1000,64,0.000726872,0.0022748
+continuous,strong_error (off-mesh),0.015625,1000,64,0.00835217,0.0102289
+continuous,weight_cocycle (off-mesh),0.015625,1000,64,5.15598e-05,0.000201662
+continuous,kernel_cocycle (off-mesh),0.015625,1000,64,0.0428899,1.10042
+continuous,indicator_mismatch (off-mesh),0.015625,1000,64,0.000380208,0.0416667
+continuous,measure_cocycle (off-mesh),0.015625,1000,64,0.00255604,0.279501
+continuous,restart identity Eq.6 (on-mesh),0.015625,1000,64,2.20812e-17,5.55112e-17
+continuous,restart identity Eq.6 (off-mesh),0.015625,1000,64,0.000291051,0.000979274
+continuous,Eq.7 ito_residual,0.015625,1000,64,0.000977665,0.00292601
+continuous,Eq.7 stochastic_term,0.015625,1000,64,0.0873389,0.249123
+continuous,Eq.7 covariation_error,0.015625,1000,64,0.0131334,0.0448006
+continuous,Eq.7 covariation_size,0.015625,1000,64,0.0742612,0.0754193
+continuous,Prop.2.9 semimartingale_residual,0.015625,1000,64,0.000354044,0.00131316
+continuous,Prop.2.9 drift_error,0.015625,1000,64,0.000279939,0.00119958
+continuous,Prop.2.9 drift_size,0.015625,1000,64,0.550856,0.578287
+continuous,Prop.2.9 diffusion_error,0.015625,1000,64,0.0435253,0.155859
+continuous,Prop.2.9 diffusion_size,0.015625,1000,64,0.192283,0.240604
+continuous,Cor.2.10 restarted aggregate (on-mesh),0.015625,1000,64,4.5941e-16,8.88178e-16
+continuous,Cor.2.10 restarted aggregate (off-mesh),0.015625,1000,64,0.00185273,0.00750483
+continuous,flow (on-mesh),0.0078125,1000,64,0,0
+continuous,strong_error (on-mesh),0.0078125,1000,64,0.00419506,0.00514926
+continuous,weight_cocycle (on-mesh),0.0078125,1000,64,2.33147e-16,4.44089e-16
+continuous,kernel_cocycle (on-mesh),0.0078125,1000,64,2.27041e-16,4.44089e-16
+continuous,indicator_mismatch (on-mesh),0.0078125,1000,64,0,0
+continuous,measure_cocycle (on-mesh),0.0078125,1000,64,8.96446e-17,4.45993e-16
+continuous,flow (off-mesh),0.0078125,1000,64,0.000288959,0.000943901
+continuous,strong_error (off-mesh),0.0078125,1000,64,0.00417148,0.00514223
+continuous,weight_cocycle (off-mesh),0.0078125,1000,64,2.03245e-05,7.14122e-05
+continuous,kernel_cocycle (off-mesh),0.0078125,1000,64,0.0137926,1.09487
+continuous,indicator_mismatch (off-mesh),0.0078125,1000,64,0.000145833,0.0416667
+continuous,measure_cocycle (off-mesh),0.0078125,1000,64,0.000991599,0.280782
+continuous,restart identity Eq.6 (on-mesh),0.0078125,1000,64,2.21045e-17,5.55112e-17
+continuous,restart identity Eq.6 (off-mesh),0.0078125,1000,64,0.000182757,0.000573834
+continuous,Eq.7 ito_residual,0.0078125,1000,64,0.000519759,0.00151943
+continuous,Eq.7 stochastic_term,0.0078125,1000,64,0.0889361,0.249563
+continuous,Eq.7 covariation_error,0.0078125,1000,64,0.00908363,0.0332639
+continuous,Eq.7 covariation_size,0.0078125,1000,64,0.0743209,0.0754776
+continuous,Prop.2.9 semimartingale_residual,0.0078125,1000,64,0.000179024,0.000656652
+continuous,Prop.2.9 drift_error,0.0078125,1000,64,0.000139666,0.000596498
+continuous,Prop.2.9 drift_size,0.0078125,1000,64,0.549635,0.57716
+continuous,Prop.2.9 diffusion_error,0.0078125,1000,64,0.029968,0.0980218
+continuous,Prop.2.9 diffusion_size,0.0078125,1000,64,0.192273,0.240662
+continuous,Cor.2.10 restarted aggregate (on-mesh),0.0078125,1000,64,4.83058e-16,8.88178e-16
+continuous,Cor.2.10 restarted aggregate (off-mesh),0.0078125,1000,64,0.00160919,0.00591125
+continuous,flow (on-mesh),0.00390625,1000,64,0,0
+continuous,strong_error (on-mesh),0.00390625,1000,64,0.00207841,0.00253367
+continuous,weight_cocycle (on-mesh),0.00390625,1000,64,2.37255e-16,4.44089e-16
+continuous,kernel_cocycle (on-mesh),0.00390625,1000,64,2.31704e-16,4.44089e-16
+continuous,indicator_mismatch (on-mesh),0.00390625,1000,64,0,0
+continuous,measure_cocycle (on-mesh),0.00390625,1000,64,8.98676e-17,4.45993e-16
+continuous,flow (off-mesh),0.00390625,1000,64,0.000180258,0.000526539
+continuous,strong_error (off-mesh),0.00390625,1000,64,0.00206963,0.00270229
+continuous,weight_cocycle (off-mesh),0.00390625,1000,64,1.27705e-05,5.29285e-05
+continuous,kernel_cocycle (off-mesh),0.00390625,1000,64,0.00737363,1.10076
+continuous,indicator_mismatch (off-mesh),0.00390625,1000,64,4.6875e-05,0.015625
+continuous,measure_cocycle (off-mesh),0.00390625,1000,64,0.000337179,0.115955
+continuous,restart identity Eq.6 (on-mesh),0.00390625,1000,64,2.213e-17,8.32667e-17
+continuous,restart identity Eq.6 (off-mesh),0.00390625,1000,64,7.66595e-05,0.000284787
+continuous,Eq.7 ito_residual,0.00390625,1000,64,0.00028206,0.000950855
+continuous,Eq.7 stochastic_term,0.00390625,1000,64,0.0901707,0.249457
+continuous,Eq.7 covariation_error,0.00390625,1000,64,0.00634898,0.0207998
+continuous,Eq.7 covariation_size,0.00390625,1000,64,0.0743507,0.0755076
+continuous,Prop.2.9 semimartingale_residual,0.00390625,1000,64,9.0438e-05,0.000328318
+continuous,Prop.2.9 drift_error,0.00390625,1000,64,6.97408e-05,0.000298223
+continuous,Prop.2.9 drift_size,0.00390625,1000,64,0.549023,0.576658
+continuous,Prop.2.9 diffusion_error,0.00390625,1000,64,0.0214122,0.06814
+continuous,Prop.2.9 diffusion_size,0.00390625,1000,64,0.192271,0.240631
+continuous,Cor.2.10 restarted aggregate (on-mesh),0.00390625,1000,64,5.19473e-16,1.33227e-15
+continuous,Cor.2.10 restarted aggregate (off-mesh),0.00390625,1000,64,0.000971229,0.00397385
+continuous,flow (on-mesh),0.00195312,1000,64,0,0
+continuous,strong_error (on-mesh),0.00195312,1000,64,0.00102233,0.00126023
+continuous,weight_cocycle (on-mesh),0.00195312,1000,64,2.46803e-16,6.66134e-16
+continuous,kernel_cocycle (on-mesh),0.00195312,1000,64,2.40696e-16,6.66134e-16
+continuous,indicator_mismatch (on-mesh),0.00195312,1000,64,0,0
+continuous,measure_cocycle (on-mesh),0.00195312,1000,64,9.48293e-17,5.57491e-16
+continuous,flow (off-mesh),0.00195312,1000,64,7.67006e-05,0.000224449
+continuous,strong_error (off-mesh),0.00195312,1000,64,0.00101865,0.00124989
+continuous,weight_cocycle (off-mesh),0.00195312,1000,64,5.45122e-06,2.27499e-05
+continuous,kernel_cocycle (off-mesh),0.00195312,1000,64,0.00630258,1.09413
+continuous,indicator_mismatch (off-mesh),0.00195312,1000,64,4.16667e-05,0.015625
+continuous,measure_cocycle (off-mesh),0.00195312,1000,64,0.000331873,0.123347
+continuous,restart identity Eq.6 (on-mesh),0.00195312,1000,64,2.25719e-17,5.55112e-17
+continuous,restart identity Eq.6 (off-mesh),0.00195312,1000,64,4.55886e-05,0.000154241
+continuous,Eq.7 ito_residual,0.00195312,1000,64,0.000160675,0.000646167
+continuous,Eq.7 stochastic_term,0.00195312,1000,64,0.091038,0.24948
+continuous,Eq.7 covariation_error,0.00195312,1000,64,0.00453524,0.0155354
+continuous,Eq.7 covariation_size,0.00195312,1000,64,0.0743654,0.0755228
+continuous,Prop.2.9 semimartingale_residual,0.00195312,1000,64,4.5569e-05,0.000164136
+continuous,Prop.2.9 drift_error,0.00195312,1000,64,3.48445e-05,0.000149061
+continuous,Prop.2.9 drift_size,0.00195312,1000,64,0.548716,0.576381
+continuous,Prop.2.9 diffusion_error,0.00195312,1000,64,0.0152696,0.0663579
+continuous,Prop.2.9 diffusion_size,0.00195312,1000,64,0.192269,0.240626
+continuous,Cor.2.10 restarted aggregate (on-mesh),0.00195312,1000,64,5.78093e-16,1.33227e-15
+continuous,Cor.2.10 restarted aggregate (off-mesh),0.00195312,1000,64,0.000789439,0.00314116
+continuous,flow (on-mesh),0.000976562,1000,64,0,0
+continuous,strong_error (on-mesh),0.000976562,1000,64,0.000495393,0.000647017
+continuous,weight_cocycle (on-mesh),0.000976562,1000,64,2.62124e-16,6.66134e-16
+continuous,kernel_cocycle (on-mesh),0.000976562,1000,64,2.56017e-16,6.66134e-16
+continuous,indicator_mismatch (on-mesh),0.000976562,1000,64,0,0
+continuous,measure_cocycle (on-mesh),0.000976562,1000,64,9.8676e-17,5.57491e-16
+continuous,flow (off-mesh),0.000976562,1000,64,4.58013e-05,0.000139704
+continuous,strong_error (off-mesh),0.000976562,1000,64,0.000492872,0.000620457
+continuous,weight_cocycle (off-mesh),0.000976562,1000,64,3.24537e-06,1.2685e-05
+continuous,kernel_cocycle (off-mesh),0.000976562,1000,64,0.00205802,1.05145
+continuous,indicator_mismatch (off-mesh),0.000976562,1000,64,2.08333e-05,0.015625
+continuous,measure_cocycle (off-mesh),0.000976562,1000,64,0.000291194,0.211066
+continuous,restart identity Eq.6 (on-mesh),0.000976562,1000,64,2.28001e-17,8.32667e-17
+continuous,restart identity Eq.6 (off-mesh),0.000976562,1000,64,1.79043e-05,6.06397e-05
+continuous,Eq.7 ito_residual,0.000976562,1000,64,9.61812e-05,0.000368538
+continuous,Eq.7 stochastic_term,0.000976562,1000,64,0.0916435,0.249494
+continuous,Eq.7 covariation_error,0.000976562,1000,64,0.00327273,0.0103056
+continuous,Eq.7 covariation_size,0.000976562,1000,64,0.0743728,0.0755306
+continuous,Prop.2.9 semimartingale_residual,0.000976562,1000,64,2.28985e-05,8.20726e-05
+continuous,Prop.2.9 drift_error,0.000976562,1000,64,1.74167e-05,7.45421e-05
+continuous,Prop.2.9 drift_size,0.000976562,1000,64,0.548564,0.576273
+continuous,Prop.2.9 diffusion_error,0.000976562,1000,64,0.0106038,0.0360215
+continuous,Prop.2.9 diffusion_size,0.000976562,1000,64,0.192268,0.240614
+continuous,Cor.2.10 restarted aggregate (on-mesh),0.000976562,1000,64,6.49258e-16,2.22045e-15
+continuous,Cor.2.10 restarted aggregate (off-mesh),0.000976562,1000,64,0.000454867,0.00205571
+continuous 40x40,flow (on-mesh),0.015625,4,1600,0,0
+continuous 40x40,strong_error (on-mesh),0.015625,4,1600,0.00923337,0.00936477
+continuous 40x40,weight_cocycle (on-mesh),0.015625,4,1600,2.22045e-16,2.22045e-16
+continuous 40x40,kernel_cocycle (on-mesh),0.015625,4,1600,2.22045e-16,2.22045e-16
+continuous 40x40,indicator_mismatch (on-mesh),0.015625,4,1600,0,0
+continuous 40x40,measure_cocycle (on-mesh),0.015625,4,1600,9.76663e-17,1.11619e-16
+continuous 40x40,flow (off-mesh),0.015625,4,1600,0.000738405,0.0008201
+continuous 40x40,strong_error (off-mesh),0.015625,4,1600,0.00929675,0.00961699
+continuous 40x40,weight_cocycle (off-mesh),0.015625,4,1600,5.62075e-05,8.55802e-05
+continuous 40x40,kernel_cocycle (off-mesh),0.015625,4,1600,0.814316,1.09567
+continuous 40x40,indicator_mismatch (off-mesh),0.015625,4,1600,0.0009375,0.00333333
+continuous 40x40,measure_cocycle (off-mesh),0.015625,4,1600,0.00548823,0.0209382
+continuous 40x40,restart identity Eq.6 (on-mesh),0.015625,4,1600,2.08167e-17,4.16334e-17
+continuous 40x40,restart identity Eq.6 (off-mesh),0.015625,4,1600,0.000280525,0.000429666
+continuous 40x40,Eq.7 ito_residual,0.015625,4,1600,0.00107991,0.00152167
+continuous 40x40,Eq.7 stochastic_term,0.015625,4,1600,0.0831718,0.108735
+continuous 40x40,Eq.7 covariation_error,0.015625,4,1600,0.0138621,0.0190118
+continuous 40x40,Eq.7 covariation_size,0.015625,4,1600,0.074251,0.07536
+continuous 40x40,Prop.2.9 semimartingale_residual,0.015625,4,1600,0.000294428,0.000461714
+continuous 40x40,Prop.2.9 drift_error,0.015625,4,1600,0.000247744,0.000428117
+continuous 40x40,Prop.2.9 drift_size,0.015625,4,1600,0.550285,0.556951
+continuous 40x40,Prop.2.9 diffusion_error,0.015625,4,1600,0.0428955,0.0657757
+continuous 40x40,Prop.2.9 diffusion_size,0.015625,4,1600,0.189566,0.196676
+continuous 40x40,Cor.2.10 restarted aggregate (on-mesh),0.015625,4,1600,4.44089e-16,4.44089e-16
+continuous 40x40,Cor.2.10 restarted aggregate (off-mesh),0.015625,4,1600,0.00146642,0.00363094
+continuous 40x40,flow (on-mesh),0.0078125,4,1600,0,0
+continuous 40x40,strong_error (on-mesh),0.0078125,4,1600,0.00465439,0.00478261
+continuous 40x40,weight_cocycle (on-mesh),0.0078125,4,1600,2.22045e-16,2.22045e-16
+continuous 40x40,kernel_cocycle (on-mesh),0.0078125,4,1600,2.22045e-16,2.22045e-16
+continuous 40x40,indicator_mismatch (on-mesh),0.0078125,4,1600,0,0
+continuous 40x40,measure_cocycle (on-mesh),0.0078125,4,1600,1.11619e-16,2.23237e-16
+continuous 40x40,flow (off-mesh),0.0078125,4,1600,0.000239911,0.000510376
+continuous 40x40,strong_error (off-mesh),0.0078125,4,1600,0.0046424,0.00478953
+continuous 40x40,weight_cocycle (off-mesh),0.0078125,4,1600,2.499e-05,5.2465e-05
+continuous 40x40,kernel_cocycle (off-mesh),0.0078125,4,1600,2.499e-05,5.2465e-05
+continuous 40x40,indicator_mismatch (off-mesh),0.0078125,4,1600,0,0
+continuous 40x40,measure_cocycle (off-mesh),0.0078125,4,1600,1.31777e-05,2.7931e-05
+continuous 40x40,restart identity Eq.6 (on-mesh),0.0078125,4,1600,2.77556e-17,4.16334e-17
+continuous 40x40,restart identity Eq.6 (off-mesh),0.0078125,4,1600,0.000253407,0.000455252
+continuous 40x40,Eq.7 ito_residual,0.0078125,4,1600,0.000594607,0.000813514
+continuous 40x40,Eq.7 stochastic_term,0.0078125,4,1600,0.0851494,0.11058
+continuous 40x40,Eq.7 covariation_error,0.0078125,4,1600,0.00829945,0.0122365
+continuous 40x40,Eq.7 covariation_size,0.0078125,4,1600,0.0743104,0.0754194
+continuous 40x40,Prop.2.9 semimartingale_residual,0.0078125,4,1600,0.000152996,0.000236694
+continuous 40x40,Prop.2.9 drift_error,0.0078125,4,1600,0.000123291,0.00021306
+continuous 40x40,Prop.2.9 drift_size,0.0078125,4,1600,0.549052,0.555684
+continuous 40x40,Prop.2.9 diffusion_error,0.0078125,4,1600,0.0140075,0.0292477
+continuous 40x40,Prop.2.9 diffusion_size,0.0078125,4,1600,0.189521,0.196756
+continuous 40x40,Cor.2.10 restarted aggregate (on-mesh),0.0078125,4,1600,4.44089e-16,4.44089e-16
+continuous 40x40,Cor.2.10 restarted aggregate (off-mesh),0.0078125,4,1600,0.00140636,0.00245966
+continuous 40x40,flow (on-mesh),0.00390625,4,1600,0,0
+continuous 40x40,strong_error (on-mesh),0.00390625,4,1600,0.00223311,0.00236963
+continuous 40x40,weight_cocycle (on-mesh),0.00390625,4,1600,2.22045e-16,2.22045e-16
+continuous 40x40,kernel_cocycle (on-mesh),0.00390625,4,1600,2.22045e-16,2.22045e-16
+continuous 40x40,indicator_mismatch (on-mesh),0.00390625,4,1600,0,0
+continuous 40x40,measure_cocycle (on-mesh),0.00390625,4,1600,1.39523e-16,2.23237e-16
+continuous 40x40,flow (off-mesh),0.00390625,4,1600,0.000204171,0.000280851
+continuous 40x40,strong_error (off-mesh),0.00390625,4,1600,0.00229185,0.00238304
+continuous 40x40,weight_cocycle (off-mesh),0.00390625,4,1600,1.77571e-05,2.82487e-05
+continuous 40x40,kernel_cocycle (off-mesh),0.00390625,4,1600,0.268668,1.07463
+continuous 40x40,indicator_mismatch (off-mesh),0.00390625,4,1600,0.00078125,0.003125
+continuous 40x40,measure_cocycle (off-mesh),0.00390625,4,1600,0.0063487,0.0253727
+continuous 40x40,restart identity Eq.6 (on-mesh),0.00390625,4,1600,2.42861e-17,2.77556e-17
+continuous 40x40,restart identity Eq.6 (off-mesh),0.00390625,4,1600,5.34344e-05,7.21596e-05
+continuous 40x40,Eq.7 ito_residual,0.00390625,4,1600,0.00035666,0.000554374
+continuous 40x40,Eq.7 stochastic_term,0.00390625,4,1600,0.0859841,0.110584
+continuous 40x40,Eq.7 covariation_error,0.00390625,4,1600,0.00834915,0.0126008
+continuous 40x40,Eq.7 covariation_size,0.00390625,4,1600,0.0743371,0.0754502
+continuous 40x40,Prop.2.9 semimartingale_residual,0.00390625,4,1600,7.74947e-05,0.000118297
+continuous 40x40,Prop.2.9 drift_error,0.00390625,4,1600,6.17294e-05,0.000106334
+continuous 40x40,Prop.2.9 drift_size,0.00390625,4,1600,0.548431,0.555095
+continuous 40x40,Prop.2.9 diffusion_error,0.00390625,4,1600,0.0220605,0.031829
+continuous 40x40,Prop.2.9 diffusion_size,0.00390625,4,1600,0.189442,0.196683
+continuous 40x40,Cor.2.10 restarted aggregate (on-mesh),0.00390625,4,1600,4.996e-16,6.66134e-16
+continuous 40x40,Cor.2.10 restarted aggregate (off-mesh),0.00390625,4,1600,0.00127196,0.00188715
+continuous 40x40,flow (on-mesh),0.00195312,4,1600,0,0
+continuous 40x40,strong_error (on-mesh),0.00195312,4,1600,0.00112839,0.00120329
+continuous 40x40,weight_cocycle (on-mesh),0.00195312,4,1600,4.44089e-16,4.44089e-16
+continuous 40x40,kernel_cocycle (on-mesh),0.00195312,4,1600,4.44089e-16,4.44089e-16
+continuous 40x40,indicator_mismatch (on-mesh),0.00195312,4,1600,0,0
+continuous 40x40,measure_cocycle (on-mesh),0.00195312,4,1600,1.25571e-16,2.23237e-16
+continuous 40x40,flow (off-mesh),0.00195312,4,1600,0.000100542,0.000103979
+continuous 40x40,strong_error (off-mesh),0.00195312,4,1600,0.00113295,0.00118329
+continuous 40x40,weight_cocycle (off-mesh),0.00195312,4,1600,8.78712e-06,1.06155e-05
+continuous 40x40,kernel_cocycle (off-mesh),0.00195312,4,1600,0.267844,1.07135
+continuous 40x40,indicator_mismatch (off-mesh),0.00195312,4,1600,5.20833e-05,0.000208333
+continuous 40x40,measure_cocycle (off-mesh),0.00195312,4,1600,0.000139688,0.000544917
+continuous 40x40,restart identity Eq.6 (on-mesh),0.00195312,4,1600,3.1225e-17,4.16334e-17
+continuous 40x40,restart identity Eq.6 (off-mesh),0.00195312,4,1600,3.99946e-05,5.95295e-05
+continuous 40x40,Eq.7 ito_residual,0.00195312,4,1600,0.000189779,0.00026025
+continuous 40x40,Eq.7 stochastic_term,0.00195312,4,1600,0.0869556,0.110568
+continuous 40x40,Eq.7 covariation_error,0.00195312,4,1600,0.00627842,0.00812131
+continuous 40x40,Eq.7 covariation_size,0.00195312,4,1600,0.0743513,0.0754654
+continuous 40x40,Prop.2.9 semimartingale_residual,0.00195312,4,1600,3.93093e-05,5.94004e-05
+continuous 40x40,Prop.2.9 drift_error,0.00195312,4,1600,3.07903e-05,5.30835e-05
+continuous 40x40,Prop.2.9 drift_size,0.00195312,4,1600,0.548107,0.554802
+continuous 40x40,Prop.2.9 diffusion_error,0.00195312,4,1600,0.0151445,0.0204815
+continuous 40x40,Prop.2.9 diffusion_size,0.00195312,4,1600,0.189441,0.196638
+continuous 40x40,Cor.2.10 restarted aggregate (on-mesh),0.00195312,4,1600,5.55112e-16,6.66134e-16
+continuous 40x40,Cor.2.10 restarted aggregate (off-mesh),0.00195312,4,1600,0.00109846,0.00146003
+continuous 40x40,flow (on-mesh),0.000976562,4,1600,0,0
+continuous 40x40,strong_error (on-mesh),0.000976562,4,1600,0.00053352,0.00058451
+continuous 40x40,weight_cocycle (on-mesh),0.000976562,4,1600,3.88578e-16,4.44089e-16
+continuous 40x40,kernel_cocycle (on-mesh),0.000976562,4,1600,3.88578e-16,4.44089e-16
+continuous 40x40,indicator_mismatch (on-mesh),0.000976562,4,1600,0,0
+continuous 40x40,measure_cocycle (on-mesh),0.000976562,4,1600,1.11619e-16,2.23237e-16
+continuous 40x40,flow (off-mesh),0.000976562,4,1600,4.02344e-05,5.6532e-05
+continuous 40x40,strong_error (off-mesh),0.000976562,4,1600,0.000531994,0.000555672
+continuous 40x40,weight_cocycle (off-mesh),0.000976562,4,1600,3.61504e-06,5.80947e-06
+continuous 40x40,kernel_cocycle (off-mesh),0.000976562,4,1600,3.61504e-06,5.80947e-06
+continuous 40x40,indicator_mismatch (off-mesh),0.000976562,4,1600,0,0
+continuous 40x40,measure_cocycle (off-mesh),0.000976562,4,1600,1.93007e-06,3.06336e-06
+continuous 40x40,restart identity Eq.6 (on-mesh),0.000976562,4,1600,2.08167e-17,2.77556e-17
+continuous 40x40,restart identity Eq.6 (off-mesh),0.000976562,4,1600,1.53105e-05,2.32061e-05
+continuous 40x40,Eq.7 ito_residual,0.000976562,4,1600,0.000105179,0.000220852
+continuous 40x40,Eq.7 stochastic_term,0.000976562,4,1600,0.0882814,0.113064
+continuous 40x40,Eq.7 covariation_error,0.000976562,4,1600,0.00333564,0.003726
+continuous 40x40,Eq.7 covariation_size,0.000976562,4,1600,0.0743595,0.0754726
+continuous 40x40,Prop.2.9 semimartingale_residual,0.000976562,4,1600,1.97222e-05,3.0007e-05
+continuous 40x40,Prop.2.9 drift_error,0.000976562,4,1600,1.53849e-05,2.65156e-05
+continuous 40x40,Prop.2.9 drift_size,0.000976562,4,1600,0.547945,0.554646
+continuous 40x40,Prop.2.9 diffusion_error,0.000976562,4,1600,0.00721113,0.00889689
+continuous 40x40,Prop.2.9 diffusion_size,0.000976562,4,1600,0.189434,0.196652
+continuous 40x40,Cor.2.10 restarted aggregate (on-mesh),0.000976562,4,1600,7.21645e-16,8.88178e-16
+continuous 40x40,Cor.2.10 restarted aggregate (off-mesh),0.000976562,4,1600,0.000336176,0.000513497

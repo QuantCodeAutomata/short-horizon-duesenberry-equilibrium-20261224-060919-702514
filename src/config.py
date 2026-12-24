@@ -70,6 +70,8 @@ E2_PATHWISE_HORIZON = 1.0  # horizon of the pathwise studies (years); not specif
 # (stock multiple m, consumption multiple lambda) of proportional strategies; not specified
 E2_PROPORTIONAL = ((0.0, 1.0), (0.5, 1.0), (1.5, 1.0), (2.0, 1.0), (1.0, 0.5), (1.0, 1.5), (1.0, 2.0))
 E2_CONSUMPTION_SCALES = (0.5, 0.8, 1.2, 1.5)  # c~ = lambda c, bond-financed difference; not specified
+E2_DETERMINISTIC_SE = 1e-6  # budget standard error below which a budget is deterministic; not specified
+E2_ACCOUNT_FLOOR = 0.5  # account/candidate ratio that ends a consumption deviation (-); not specified
 E2_CONSUMPTION_TILTS = (-0.8, 0.8)  # c~ = c (1 + k (t/T - 1/2)); not specified in the paper
 
 # --- Experiment 3: rolling short-horizon construction (Theorem 4.2) ------------------
@@ -107,9 +109,10 @@ E4_WINDOW = 0.0625  # realized-covariation window (years); not specified in the 
 E4_CHUNK = 500  # paths per chunk (-); memory control
 E4_PDE_W_LIMIT = 8.0  # half-width of the w-grid of the Feynman-Kac PDE; not specified
 E4_PDE_W_POINTS = 401  # w-grid points of the PDE (-); not specified in the paper
-E4_PDE_DT = 0.01  # time step of the PDE (years); not specified in the paper
+E4_PDE_DT = 2.0**-7  # time step of the PDE (years); not specified in the paper
 E4_PDE_TAIL = 30.0  # PDE terminal time is T + tail/gamma_lo (-); not specified in the paper
-E4_NESTED_PATHS = 20000  # paths of the nested Monte Carlo check of the PDE; not specified
+E4_REGRESSION_TIME = 1.0  # date t of the least-squares Monte Carlo check (years); not specified
+E4_REGRESSION_DEGREE = 4  # polynomial degree in W_t of that regression (-); not specified
 
 # --- Experiments 6 and 7: explicit parametrizations (Section 5) ----------------------
 E67_DT_EXPONENTS = (6, 8, 10)  # dt = 2^-k refinement; not specified in the paper
@@ -121,12 +124,14 @@ E67_LONG_DT = 0.05  # time step of the long-horizon run (years); not specified i
 E67_LONG_PATHS = 1000  # paths of the long-horizon run (-); not specified in the paper
 E6_B_DECAY = 0.1  # b in B_t(x) = B_0(x) e^{-bt} (1/year); not specified in the paper
 E6_B_LEVEL = 0.4  # amplitude of B_0(x) = 0.4(1+tanh x1)/2 + 0.05; not specified in the paper
-E6_B_FLOOR = 0.05  # floor of B_0(x); not specified in the paper
+E6_B_FLOOR = 0.05  # floor of B_0(x) (-); not specified in the paper
+E67_CHECK_POINTS = ((0.0, 0.0), (-4.0, -4.0), (-4.0, 4.0), (4.0, -4.0), (4.0, 4.0))  # atoms where
+# type-level bounds are checked; not specified in the paper
 E7_CHI_DECAY = 0.1  # c in chi_t = chi_0 e^{-ct} (1/year); not specified in the paper
-E7_CHI_MARGIN = 0.9  # safety factor of chi_bar in condition (50); not specified in the paper
-E7_U_OFFSET = 0.05  # u_0 = f + 0.05 in the u-primitive construction; not specified in the paper
-E7_U_SLOPE = 0.001  # epsilon in u_t = u_0 + epsilon t (1/year); not specified in the paper
-E7_U_BOUND = 0.99  # u is rescaled if max int y u dmu exceeds this bound; not specified
+E7_CHI_MASS = 0.25  # int y chi_0 dmu, small enough for condition (50); not specified
+E7_F_MASS = 0.2  # int y f dmu of the u-primitive construction; not specified in the paper
+E7_U_OFFSET = 0.05  # (u_0 - f) int y dmu (-); not specified in the paper
+E7_U_SLOPE = 0.001  # eps int y dmu (1/year), keeps int y u dmu < 1; not specified in the paper
 
 # --- Experiment 5: empirical decompositions (Table 1, Remarks 4.8-4.9) ----------------
 E5_PERIODS = (  # (sample label, first year, last year) of Table 1
@@ -162,3 +167,11 @@ E5_LABOR_SHARE = 2.0 / 3.0  # labor-wealth share P^L/P^W (Remark 4.9)
 E5_CORRELATIONS = (-0.5, 0.0, 0.5, 1.0)  # corr(labor, equity wealth) scenarios; not specified
 E5_BOOTSTRAP_REPS = 5000  # bootstrap replications for CIs (-); not specified in the paper
 E5_POSTWAR_START = 1952  # first year of the post-war consumption estimates (Remark 4.9 window)
+E5_BORROWING_SERIES = ("TERMCBCCALLNS", "TERMCBPER24NS")  # FRED credit-card and 24-month
+# personal-loan rates; series choice not specified in the paper
+E5_CONSUMPTION_SERIES = (  # (FRED id, label, periods per year) of consumption estimates
+    ("PCEC", "nominal total PCE", 4),
+    ("PCECC96", "real total PCE", 4),
+)
+E5_POPULATION_SERIES = "B230RC0Q173SBEA"  # FRED population used for per-capita PCE
+E5_VOL_RATIOS = (0.5, 1.0, 1.5, 2.0, 2.5)  # sigma^W / sigma^Sigma scenarios in Eq. (45); not specified

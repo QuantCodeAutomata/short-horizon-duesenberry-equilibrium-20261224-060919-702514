@@ -1,0 +1,121 @@
+endowment,alpha,beta,dt,quantity,mean_over_paths,max_over_paths
+bond,0.3,0.2,0.015625,financing identity (13),0.0156219,0.164362
+bond,0.3,0.2,0.015625,income claim identity,0.000290548,0.000422616
+bond,0.3,0.2,0.015625,deflated identity (15),0.0699501,0.441133
+bond,0.3,0.2,0.015625,budget identity (22),7.73909e-07,1.65101e-06
+bond,0.3,0.2,0.015625,martingale integrand H(pi_C sigma - xi_C theta),2.09096e-16,8.03058e-16
+bond,0.5,0.1,0.015625,financing identity (13),0.0161982,0.17408
+bond,0.5,0.1,0.015625,income claim identity,0.000290548,0.000422616
+bond,0.5,0.1,0.015625,deflated identity (15),0.06995,0.441134
+bond,0.5,0.1,0.015625,budget identity (22),2.76595e-07,5.90069e-07
+bond,0.5,0.1,0.015625,martingale integrand H(pi_C sigma - xi_C theta),2.06847e-16,8.51453e-16
+bond,0.7,0.05,0.015625,financing identity (13),0.0164422,0.178159
+bond,0.7,0.05,0.015625,income claim identity,0.000290548,0.000422616
+bond,0.7,0.05,0.015625,deflated identity (15),0.06995,0.441135
+bond,0.7,0.05,0.015625,budget identity (22),1.62674e-07,3.47037e-07
+bond,0.7,0.05,0.015625,martingale integrand H(pi_C sigma - xi_C theta),2.0655e-16,8.3902e-16
+state_price,0.3,0.2,0.015625,financing identity (13),0.0863911,0.612429
+state_price,0.3,0.2,0.015625,income claim identity,0.10177,0.777213
+state_price,0.3,0.2,0.015625,deflated identity (15),7.46622e-07,1.61132e-06
+state_price,0.3,0.2,0.015625,budget identity (22),7.73909e-07,1.65101e-06
+state_price,0.3,0.2,0.015625,martingale integrand H(pi_C sigma - xi_C theta),4.60151e-16,8.40312e-16
+state_price,0.5,0.1,0.015625,financing identity (13),0.0856863,0.60271
+state_price,0.5,0.1,0.015625,income claim identity,0.10177,0.777213
+state_price,0.5,0.1,0.015625,deflated identity (15),2.49308e-07,5.50379e-07
+state_price,0.5,0.1,0.015625,budget identity (22),2.76595e-07,5.90069e-07
+state_price,0.5,0.1,0.015625,martingale integrand H(pi_C sigma - xi_C theta),4.59523e-16,8.32198e-16
+state_price,0.7,0.05,0.015625,financing identity (13),0.0854083,0.598631
+state_price,0.7,0.05,0.015625,income claim identity,0.10177,0.777213
+state_price,0.7,0.05,0.015625,deflated identity (15),1.35387e-07,3.07348e-07
+state_price,0.7,0.05,0.015625,budget identity (22),1.62674e-07,3.47037e-07
+state_price,0.7,0.05,0.015625,martingale integrand H(pi_C sigma - xi_C theta),4.61699e-16,8.26431e-16
+bond,0.3,0.2,0.00390625,financing identity (13),0.00820486,0.0537019
+bond,0.3,0.2,0.00390625,income claim identity,7.26271e-05,0.000105639
+bond,0.3,0.2,0.00390625,deflated identity (15),0.0368286,0.181612
+bond,0.3,0.2,0.00390625,budget identity (22),4.83693e-08,1.03188e-07
+bond,0.3,0.2,0.00390625,martingale integrand H(pi_C sigma - xi_C theta),2.28925e-16,8.10375e-16
+bond,0.5,0.1,0.00390625,financing identity (13),0.00853238,0.0569885
+bond,0.5,0.1,0.00390625,income claim identity,7.26271e-05,0.000105639
+bond,0.5,0.1,0.00390625,deflated identity (15),0.0368286,0.181612
+bond,0.5,0.1,0.00390625,budget identity (22),1.72872e-08,3.68793e-08
+bond,0.5,0.1,0.00390625,martingale integrand H(pi_C sigma - xi_C theta),2.26659e-16,8.66031e-16
+bond,0.7,0.05,0.00390625,financing identity (13),0.00866696,0.0583693
+bond,0.7,0.05,0.00390625,income claim identity,7.26271e-05,0.000105639
+bond,0.7,0.05,0.00390625,deflated identity (15),0.0368286,0.181612
+bond,0.7,0.05,0.00390625,budget identity (22),1.01671e-08,2.16898e-08
+bond,0.7,0.05,0.00390625,martingale integrand H(pi_C sigma - xi_C theta),2.25721e-16,8.94781e-16
+state_price,0.3,0.2,0.00390625,financing identity (13),0.0456205,0.201404
+state_price,0.3,0.2,0.00390625,income claim identity,0.0537759,0.255211
+state_price,0.3,0.2,0.00390625,deflated identity (15),4.66639e-08,1.00707e-07
+state_price,0.3,0.2,0.00390625,budget identity (22),4.83693e-08,1.03188e-07
+state_price,0.3,0.2,0.00390625,martingale integrand H(pi_C sigma - xi_C theta),5.11921e-16,8.46547e-16
+state_price,0.5,0.1,0.00390625,financing identity (13),0.0452667,0.198117
+state_price,0.5,0.1,0.00390625,income claim identity,0.0537759,0.255211
+state_price,0.5,0.1,0.00390625,deflated identity (15),1.55818e-08,3.43987e-08
+state_price,0.5,0.1,0.00390625,budget identity (22),1.72872e-08,3.68793e-08
+state_price,0.5,0.1,0.00390625,martingale integrand H(pi_C sigma - xi_C theta),5.13062e-16,8.32408e-16
+state_price,0.7,0.05,0.00390625,financing identity (13),0.0451249,0.196736
+state_price,0.7,0.05,0.00390625,income claim identity,0.0537759,0.255211
+state_price,0.7,0.05,0.00390625,deflated identity (15),8.4617e-09,1.92092e-08
+state_price,0.7,0.05,0.00390625,budget identity (22),1.01671e-08,2.16898e-08
+state_price,0.7,0.05,0.00390625,martingale integrand H(pi_C sigma - xi_C theta),5.1395e-16,8.30123e-16
+bond,0.3,0.2,0.000976562,financing identity (13),0.00416497,0.0303378
+bond,0.3,0.2,0.000976562,income claim identity,1.81562e-05,2.6409e-05
+bond,0.3,0.2,0.000976562,deflated identity (15),0.0186519,0.135426
+bond,0.3,0.2,0.000976562,budget identity (22),3.02308e-09,6.44925e-09
+bond,0.3,0.2,0.000976562,martingale integrand H(pi_C sigma - xi_C theta),2.435e-16,9.75059e-16
+bond,0.5,0.1,0.000976562,financing identity (13),0.00433557,0.0319248
+bond,0.5,0.1,0.000976562,income claim identity,1.81562e-05,2.6409e-05
+bond,0.5,0.1,0.000976562,deflated identity (15),0.0186519,0.135426
+bond,0.5,0.1,0.000976562,budget identity (22),1.08045e-09,2.30496e-09
+bond,0.5,0.1,0.000976562,martingale integrand H(pi_C sigma - xi_C theta),2.41173e-16,8.95024e-16
+bond,0.7,0.05,0.000976562,financing identity (13),0.00440528,0.0325803
+bond,0.7,0.05,0.000976562,income claim identity,1.81562e-05,2.6409e-05
+bond,0.7,0.05,0.000976562,deflated identity (15),0.0186519,0.135426
+bond,0.7,0.05,0.000976562,budget identity (22),6.35445e-10,1.35562e-09
+bond,0.7,0.05,0.000976562,martingale integrand H(pi_C sigma - xi_C theta),2.39727e-16,9.56779e-16
+state_price,0.3,0.2,0.000976562,financing identity (13),0.0232095,0.109972
+state_price,0.3,0.2,0.000976562,income claim identity,0.027363,0.140336
+state_price,0.3,0.2,0.000976562,deflated identity (15),2.91649e-09,6.29421e-09
+state_price,0.3,0.2,0.000976562,budget identity (22),3.02308e-09,6.44925e-09
+state_price,0.3,0.2,0.000976562,martingale integrand H(pi_C sigma - xi_C theta),5.45846e-16,8.47223e-16
+state_price,0.5,0.1,0.000976562,financing identity (13),0.0230322,0.108385
+state_price,0.5,0.1,0.000976562,income claim identity,0.027363,0.140336
+state_price,0.5,0.1,0.000976562,deflated identity (15),9.7386e-10,2.14992e-09
+state_price,0.5,0.1,0.000976562,budget identity (22),1.08045e-09,2.30496e-09
+state_price,0.5,0.1,0.000976562,martingale integrand H(pi_C sigma - xi_C theta),5.46464e-16,8.32417e-16
+state_price,0.7,0.05,0.000976562,financing identity (13),0.0229608,0.10773
+state_price,0.7,0.05,0.000976562,income claim identity,0.027363,0.140336
+state_price,0.7,0.05,0.000976562,deflated identity (15),5.28856e-10,1.20058e-09
+state_price,0.7,0.05,0.000976562,budget identity (22),6.35445e-10,1.35562e-09
+state_price,0.7,0.05,0.000976562,martingale integrand H(pi_C sigma - xi_C theta),5.47557e-16,8.30123e-16
+bond,0.3,0.2,0.000244141,financing identity (13),0.00210451,0.0142223
+bond,0.3,0.2,0.000244141,income claim identity,4.539e-06,6.60218e-06
+bond,0.3,0.2,0.000244141,deflated identity (15),0.00947882,0.0440063
+bond,0.3,0.2,0.000244141,budget identity (22),1.88942e-10,4.03078e-10
+bond,0.3,0.2,0.000244141,martingale integrand H(pi_C sigma - xi_C theta),2.52466e-16,9.22926e-16
+bond,0.5,0.1,0.000244141,financing identity (13),0.00219094,0.014842
+bond,0.5,0.1,0.000244141,income claim identity,4.539e-06,6.60218e-06
+bond,0.5,0.1,0.000244141,deflated identity (15),0.00947882,0.0440063
+bond,0.5,0.1,0.000244141,budget identity (22),6.75272e-11,1.4406e-10
+bond,0.5,0.1,0.000244141,martingale integrand H(pi_C sigma - xi_C theta),2.49155e-16,9.56316e-16
+bond,0.7,0.05,0.000244141,financing identity (13),0.00222616,0.015095
+bond,0.7,0.05,0.000244141,income claim identity,4.539e-06,6.60218e-06
+bond,0.7,0.05,0.000244141,deflated identity (15),0.00947882,0.0440063
+bond,0.7,0.05,0.000244141,budget identity (22),3.97161e-11,8.47296e-11
+bond,0.7,0.05,0.000244141,martingale integrand H(pi_C sigma - xi_C theta),2.47991e-16,9.56609e-16
+state_price,0.3,0.2,0.000244141,financing identity (13),0.011729,0.0499483
+state_price,0.3,0.2,0.000244141,income claim identity,0.0138273,0.0641772
+state_price,0.3,0.2,0.000244141,deflated identity (15),1.82281e-10,3.93392e-10
+state_price,0.3,0.2,0.000244141,budget identity (22),1.88942e-10,4.03078e-10
+state_price,0.3,0.2,0.000244141,martingale integrand H(pi_C sigma - xi_C theta),5.66388e-16,8.4691e-16
+state_price,0.5,0.1,0.000244141,financing identity (13),0.0116393,0.0493287
+state_price,0.5,0.1,0.000244141,income claim identity,0.0138273,0.0641772
+state_price,0.5,0.1,0.000244141,deflated identity (15),6.08656e-11,1.34373e-10
+state_price,0.5,0.1,0.000244141,budget identity (22),6.75272e-11,1.4406e-10
+state_price,0.5,0.1,0.000244141,martingale integrand H(pi_C sigma - xi_C theta),5.65749e-16,8.32596e-16
+state_price,0.7,0.05,0.000244141,financing identity (13),0.0116031,0.0490756
+state_price,0.7,0.05,0.000244141,income claim identity,0.0138273,0.0641772
+state_price,0.7,0.05,0.000244141,deflated identity (15),3.30532e-11,7.50381e-11
+state_price,0.7,0.05,0.000244141,budget identity (22),3.97161e-11,8.47287e-11
+state_price,0.7,0.05,0.000244141,martingale integrand H(pi_C sigma - xi_C theta),5.66274e-16,8.31343e-16

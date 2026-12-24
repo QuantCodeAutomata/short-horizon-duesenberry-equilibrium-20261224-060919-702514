@@ -97,6 +97,7 @@ def one_factor_economy() -> Economy:
 def population_series(
     economy: Economy, dw: np.ndarray, dt: float,
     observe: Callable[[int, np.ndarray, np.ndarray], dict] | None = None,
+    with_ito: bool = True,
 ) -> dict[str, np.ndarray]:
     """Pathwise population integrals on the Euler grid.
 
@@ -105,6 +106,7 @@ def population_series(
     diff_income = Sigma^I and diff_loading = Sigma^gamma (Eq. 47), drift_income and
     drift_loading (Ito drifts of I^mu and of -d eta/dt). ``observe(k, x, z)`` receives the
     states (paths, types, d) and z = e^{-int gamma} y and returns extra (paths,) series.
+    ``with_ito=False`` keeps only eta, loading and income (long-horizon runs).
     """
     n_steps, n_paths = dw.shape[:2]
     mass, covariance = economy.weights, economy.diffusion @ economy.diffusion.T
@@ -123,17 +125,16 @@ def population_series(
         gamma = economy.impatience.value(x)
         income = economy.income.value(x)
         z = np.exp(-integral) * economy.wealth
-        gamma_drift, gamma_diffusion = generator(economy.impatience)
-        income_drift, income_diffusion = generator(economy.income)
-        row = {
-            "eta": z @ mass,
-            "loading": (gamma * z) @ mass,
-            "income": income @ mass,
-            "diff_income": np.einsum("pmj,m->pj", income_diffusion, mass),
-            "diff_loading": np.einsum("pmj,pm,m->pj", gamma_diffusion, z, mass),
-            "drift_income": income_drift @ mass,
-            "drift_loading": ((gamma_drift - gamma**2) * z) @ mass,
-        }
+        row = {"eta": z @ mass, "loading": (gamma * z) @ mass, "income": income @ mass}
+        if with_ito:
+            gamma_drift, gamma_diffusion = generator(economy.impatience)
+            income_drift, income_diffusion = generator(economy.income)
+            row.update({
+                "diff_income": np.einsum("pmj,m->pj", income_diffusion, mass),
+                "diff_loading": np.einsum("pmj,pm,m->pj", gamma_diffusion, z, mass),
+                "drift_income": income_drift @ mass,
+                "drift_loading": ((gamma_drift - gamma**2) * z) @ mass,
+            })
         if observe is not None:
             row.update(observe(k, x, z))
         for name, value in row.items():

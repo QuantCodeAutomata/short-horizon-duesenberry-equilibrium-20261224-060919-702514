@@ -93,12 +93,14 @@ def discounted_endowment(H: np.ndarray, Q: np.ndarray, dt: float) -> np.ndarray:
     return cumulative_trapezoid(H * Q, dt)
 
 
-def clearing_residuals(series: dict, eq: dict, dw: np.ndarray, window: int,
-                       dt: float) -> dict[str, np.ndarray]:
+def clearing_residuals(series: dict, eq: dict, dw: np.ndarray, window: int, dt: float,
+                       martingale_diffusion: np.ndarray | None = None) -> dict[str, np.ndarray]:
     """Per-path residuals of the three clearing conditions of Definition 4.4.
 
     c^mu = -d eta/H against Q + D, xi = L + eta/H against P, and
-    pi = eta kappa/H - varpi against P with kappa sigma = theta.
+    pi = eta kappa/H - varpi against P with kappa sigma = theta. "stock" takes varpi from
+    the realized covariation of M = H L - int H Q; "stock_exact" from its Ito diffusion
+    ``martingale_diffusion`` (time, path, n), zero when H L has finite variation.
     """
     H, price = eq["H"], eq["P"]
     consumption = series["loading"] / H
@@ -110,10 +112,17 @@ def clearing_residuals(series: dict, eq: dict, dw: np.ndarray, window: int,
         martingale, H, eq["L"], eq["theta"], eq["sigma"], dw, window, dt)
     starts = slice(0, -1, window)
     pi = (series["eta"] * kappa / H)[starts] - varpi
+    if martingale_diffusion is None:
+        martingale_diffusion = np.zeros_like(eq["sigma"])
+    target = -martingale_diffusion / H[..., None] - eq["L"][..., None] * eq["theta"]
+    varpi_exact = np.sum(target * eq["sigma"], axis=-1) / np.sum(eq["sigma"] ** 2, axis=-1)
+    pi_exact = series["eta"] * kappa / H - varpi_exact
     return {
+        "stock_exact": np.abs(pi_exact / price - 1.0).max(axis=0),
         "commodity": np.abs(consumption / (eq["Q"] + dividends) - 1.0).max(axis=0),
         "money": np.abs(xi / price - 1.0).max(axis=0),
         "stock": np.abs(pi / price[starts] - 1.0).max(axis=0),
+        "stock_rmse": np.sqrt(np.mean((pi / price[starts] - 1.0) ** 2, axis=0)),
         "varpi_vs_minus_L": (np.abs(varpi + eq["L"][starts]) / price[starts]).max(axis=0),
     }
 

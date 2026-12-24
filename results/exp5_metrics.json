@@ -1,0 +1,9 @@
+{
+  "all_ep_exceed_hat_ep": true,
+  "n_theta_in_range": 6,
+  "theta_min": 0.2561652124440669,
+  "theta_max": 0.43478887085102347,
+  "observed_nominal_rate": 0.04731916666666667,
+  "observed_real_rate": 0.010067259710492795,
+  "mean_inflation": 0.03699868658737816
+}

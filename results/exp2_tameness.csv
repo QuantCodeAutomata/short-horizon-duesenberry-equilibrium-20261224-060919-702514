@@ -1,0 +1,7 @@
+endowment,alpha,beta,min_xi_minus_L,min_H_xi,min_H_L_first_10pct_paths,min_H_L_all_paths,H_L_uniform_lower_bound
+bond,0.3,0.2,0.123379,-30.214,-33.2294,-33.2294,-inf
+bond,0.5,0.1,0.134295,-29.9472,-33.2294,-33.2294,-inf
+bond,0.7,0.05,0.138796,-29.8372,-33.2294,-33.2294,-inf
+state_price,0.3,0.2,0.123379,-12.2138,-16,-16,-16
+state_price,0.5,0.1,0.134295,-12,-16,-16,-16
+state_price,0.7,0.05,0.138796,-12,-16,-16,-16

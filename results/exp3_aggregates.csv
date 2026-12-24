@@ -1,0 +1,10 @@
+quantity,mean_over_paths,max_over_paths
+loading_vs_consumption,4.45144e-16,6.66134e-16
+loading_vs_derivative,0.00524984,0.0102095
+wealth_identity,4.43978e-16,4.44089e-16
+portfolio_identity,4.44922e-16,5.55112e-16
+eta_max_increase,-9.73774e-05,-3.64804e-05
+min_xi_minus_L,0.17423,0.17423
+min_H_xi_bond,-26.544,-26.544
+min_H_xi_state_price,-13.0031,-13.0031
+max_quadrature_gap,3.54349e-05,3.54349e-05

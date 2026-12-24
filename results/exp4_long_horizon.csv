@@ -1,0 +1,3 @@
+specification,integral_HQ_mean,se,integral_HQ_max,eta_0,bound_38_holds,pde_value,mc_over_pde_minus_1,mc_minus_pde_in_se,eta_T_over_eta_0_max
+constant share,2.9269,4.25354e-08,2.92691,4.87813,True,2.92688,8.5392e-06,,6.96021e-10
+state-dependent share,3.27098,0.00386146,3.844,4.87813,True,3.27771,-0.00205395,-1.74345,6.96021e-10

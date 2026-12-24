@@ -1,0 +1,7 @@
+series,real,b_c,sigma_c,n_obs,last_year
+nominal total PCE (quarterly),False,0.0658644,0.0167615,239,
+nominal total PCE per capita (quarterly),False,0.054199,0.0170758,239,
+real total PCE (quarterly),True,0.0335768,0.0146323,239,
+real total PCE per capita (quarterly),True,0.0219052,0.0145719,239,
+JST real consumption per capita (annual),True,0.0215869,0.017573,60,2011
+Shiller real consumption per capita (annual),True,0.0218806,0.0178956,58,2009

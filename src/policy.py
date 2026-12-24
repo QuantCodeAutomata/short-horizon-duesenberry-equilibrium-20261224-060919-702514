@@ -118,21 +118,32 @@ def bond_adjusted_account(
 ) -> tuple[np.ndarray, np.ndarray]:
     """(H c~, H xi~^C) per unit y for c~ = factor(t) c with the difference held in bonds.
 
-    The stock position is the candidate's. When the account is exhausted consumption
-    stops and the account stays at zero, which keeps the strategy feasible.
-    t: (n_t,), w: (n_t, n_paths).
+    The stock position is the candidate's. At the first grid date on which the account
+    falls below the fraction E2_ACCOUNT_FLOOR of the candidate account, the consumer
+    switches for good to pi^C = xi^C kappa, c = gamma xi^C, so the account stays
+    positive and no wealth is created by truncation. t: (n_t,), w: (n_t, n_paths).
     """
     dt = np.diff(t)
     rate = factor(t)
-    saving = (1.0 - rate) * gamma * np.exp(-gamma * t)
+    decay = np.exp(-gamma * t)
+    saving = (1.0 - rate) * gamma * decay
     growth = np.exp(-config.THETA * np.diff(w, axis=0) - 0.5 * config.THETA**2 * dt[:, None])
     bond = np.zeros_like(w)
     for k in range(dt.size):
         bond[k + 1] = growth[k] * (bond[k] + 0.5 * dt[k] * saving[k]) + 0.5 * dt[k] * saving[k + 1]
-    account = np.exp(-gamma * t)[:, None] + bond
-    alive = np.logical_and.accumulate(account > 0, axis=0)
-    consumption = np.where(alive, (rate * gamma * np.exp(-gamma * t))[:, None], 0.0)
-    return consumption, np.where(alive, account, 0.0)
+    account = decay[:, None] + bond
+    breached = account < config.E2_ACCOUNT_FLOOR * decay[:, None]
+    switch = np.where(breached.any(axis=0), breached.argmax(axis=0), t.size)
+    switched = np.arange(t.size)[:, None] >= switch[None, :]
+    at_switch = account[np.minimum(switch, t.size - 1), np.arange(w.shape[1])]
+    frozen = at_switch * np.exp(-gamma * (t[:, None] - t[np.minimum(switch, t.size - 1)]))
+    account = np.where(switched, frozen, account)
+    planned = (rate * gamma * decay)[:, None]
+    consumption = np.where(switched, gamma * frozen, planned)
+    # Both one-sided rates at the switch node make the trapezoidal rule exact across the jump.
+    at_node = np.arange(t.size)[:, None] == switch[None, :]
+    consumption = np.where(at_node, 0.5 * (planned + gamma * frozen), consumption)
+    return consumption, account
 
 
 def path_utility_and_budget(
