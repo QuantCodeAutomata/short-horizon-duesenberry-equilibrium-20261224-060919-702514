@@ -181,6 +181,26 @@ def implication_rows(table: pd.DataFrame, estimated_sigma: float) -> tuple[list,
     return impatience, labor, ratios
 
 
+def borrowing_rows(tbill: pd.Series, labor: list[dict]) -> list[dict]:
+    """Volatility of household borrowing rates against the bill rate (Remark 4.9).
+
+    The implied duration D solves sigma_labor = D * (rate volatility), the first-order
+    price sensitivity of a claim on labor income; the paper specifies no valuation model.
+    """
+    required = [row["required_sigma_labor"] for row in labor]
+    rows = []
+    for series in config.E5_BORROWING_SERIES:
+        rate = data_loader.load_fred(series)
+        stats = empirical.rate_volatility(rate)
+        same_period = empirical.rate_volatility(tbill.loc[rate.dropna().index[0]:rate.dropna().index[-1]])
+        rows.append({"series": series, **stats,
+                     "bill_mean_rate": same_period["mean_rate"],
+                     "bill_vol_change": same_period["vol_change"],
+                     "required_duration_min": min(required) / stats["vol_change"],
+                     "required_duration_max": max(required) / stats["vol_change"]})
+    return rows
+
+
 def plot_table1(table: pd.DataFrame) -> None:
     """Observed premium, proxy prediction and paper values per sample."""
     primary = table[table["primary"]]
@@ -216,9 +236,7 @@ def main() -> None:
     reporting.save_table(impatience, "exp5_impatience_volatility")
     reporting.save_table(labor, "exp5_labor_volatility")
     reporting.save_table(ratios, "exp5_volatility_sensitivity")
-    reporting.save_table(
-        [{"series": series, **empirical.rate_volatility(data_loader.load_fred(series))}
-         for series in config.E5_BORROWING_SERIES], "exp5_borrowing_rates")
+    reporting.save_table(borrowing_rows(data["tbill"], labor), "exp5_borrowing_rates")
     plot_table1(table)
     primary = table[table["primary"]]
     reporting.save_metrics({
