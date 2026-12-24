@@ -113,6 +113,17 @@ def proportional_value(
     return float(running + terminal)
 
 
+def budget_quadrature_bias(t: np.ndarray, rate: float) -> float:
+    """Trapezoidal error of int_0^T E[H c] dt for E[H c_t] = rate e^{-rate t} per unit y.
+
+    Proportional strategies have rate = lambda gamma.  The bond-financed recursion keeps
+    int H c + H_T xi_T equal to the candidate's discrete budget in expectation, so its
+    rate is gamma.  Subtracting this term leaves a budget with no time-step bias.
+    """
+    mean = rate * np.exp(-rate * t)
+    return float(cumulative_trapezoid(mean, np.diff(t))[-1] + np.expm1(-rate * t[-1]))
+
+
 def bond_adjusted_account(
     t: np.ndarray, w: np.ndarray, factor: Callable[[np.ndarray], np.ndarray], gamma: float
 ) -> tuple[np.ndarray, np.ndarray]:

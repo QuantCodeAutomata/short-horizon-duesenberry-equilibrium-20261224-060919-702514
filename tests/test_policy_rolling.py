@@ -70,3 +70,12 @@ def test_rolling_recursion_converges(paths: tuple) -> None:
     assert identities["wealth_identity"].max() < 1e-12
     assert identities["loading_vs_consumption"].max() < 1e-12
     assert identities["eta_max_increase"].max() < 0
+
+
+@pytest.mark.parametrize("multiple", [1.0, 2.0])
+def test_deterministic_budget_is_exact_after_bias_removal(multiple: float) -> None:
+    t = np.linspace(0.0, 20.0, 201)
+    Hc, Hw = policy.proportional_account(t[:, None], np.zeros((t.size, 1)), 1.0, multiple, 0.4)
+    _, budget = policy.path_utility_and_budget(t, Hc, Hw, 0.5, 0.1)
+    assert budget[0] > 1.0
+    assert budget[0] - policy.budget_quadrature_bias(t, multiple * 0.4) == pytest.approx(1.0, abs=1e-12)

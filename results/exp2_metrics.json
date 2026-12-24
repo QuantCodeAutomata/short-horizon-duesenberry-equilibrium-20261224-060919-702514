@@ -23,13 +23,13 @@
   "alternatives_with_positive_gap": 156,
   "min_relative_gap": 0.0003396327584826657,
   "min_gap_in_standard_errors": 6.553666086438164,
-  "max_budget_excess_in_standard_errors_random_budgets": 1.9988379691763916,
-  "max_budget_excess_deterministic_budgets": 0.00027209107562287116,
-  "max_budget_of_alternatives": 1.0020330183228243,
-  "candidate_max_abs_budget_error": 6.780190026889343e-05,
+  "max_budget_excess_in_standard_errors_random_budgets": 1.6323279633275474,
+  "max_budget_excess_deterministic_budgets": 0.0,
+  "max_budget_of_alternatives": 1.002010696064904,
+  "candidate_max_abs_budget_error": 1.1102230246251565e-16,
   "max_abs_candidate_vs_dual": 1.695070519502906e-07,
   "inverse_marginal_max_rel_error": 3.3306690738754696e-15,
   "max_aggregate_residual": 4.440892098500626e-15,
-  "runtime_seconds": 342.1,
+  "runtime_seconds": 335.5,
   "peak_memory_mb": 769
 }

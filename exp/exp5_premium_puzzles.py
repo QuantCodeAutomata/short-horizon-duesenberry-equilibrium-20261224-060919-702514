@@ -126,7 +126,8 @@ def rate_rows(consumption: list[dict], observed: dict[str, float]) -> list[dict]
                                       config.E5_REAL_CONSUMPTION_PREMIUM)),
         ("observed nominal 3-month bill rate", "observed_nominal", observed["nominal"]),
     ]
-    rows = [{"quantity": name, "inputs": "paper", "rate": value, "paper": paper[key],
+    rows = [{"quantity": name, "inputs": "data" if key == "observed_nominal" else "paper",
+             "rate": value, "paper": paper[key],
              "verdict": empirical.verdict_value(value, paper[key])}
             for name, key, value in computed]
     low, high = config.E5_OBSERVED_REAL_RANGE

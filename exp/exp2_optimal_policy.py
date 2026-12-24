@@ -166,6 +166,7 @@ def optimality_study() -> list[dict]:
                     t, gamma * np.exp(-gamma * t), np.exp(-gamma * t), alpha, beta)[0]
                 for name, m, lam, Hc, Hw in strategies(t, w, horizon, gamma):
                     utility, budget = policy.path_utility_and_budget(t, Hc, Hw, alpha, beta)
+                    budget = budget - policy.budget_quadrature_bias(t, gamma * (lam or 1.0))
                     utility = np.broadcast_to(utility, (size,))
                     budget = np.broadcast_to(budget, (size,))
                     gap = best - utility

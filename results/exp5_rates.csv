@@ -3,7 +3,7 @@ quantity,inputs,rate,paper,verdict
 "constant impatience, real",paper,0.0349462,0.032,reproduced
 "heterogeneous impatience (46), nominal",paper,0.0437,0.0437,reproduced
 "heterogeneous impatience (46), real (b^c rounded to 2%)",paper,0.01,0.01,reproduced
-observed nominal 3-month bill rate,paper,0.0473192,0.0473,reproduced
+observed nominal 3-month bill rate,data,0.0473192,0.0473,reproduced
 observed real 3-month bill rate,data,0.0100673,0.008-0.02,reproduced
 "heterogeneous impatience (46), real with b^c = 2.31%",paper,0.0131,,
 "constant impatience, nominal total PCE (quarterly)","estimated b^c, sigma^c",0.0775835,,
