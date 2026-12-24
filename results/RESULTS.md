@@ -172,6 +172,6 @@ The chi primitive and u = 2 f eta/eta_0 satisfy the properties of Example 5.3 ov
 ## Not reproduced
 
 - State-tameness for the bond-financed endowment (Experiments 2 and 3; see above).
-- Higher volatility of household borrowing rates than of the bill rate (Remark 4.9): not found in the two lending-rate series (Experiment 5).
+- Higher volatility of household borrowing rates than of the bill rate (Remark 4.9): not found in the two lending-rate series (Experiment 5). The paper does not specify the series or the volatility measure, and the cause of the difference was not identified.
 - Properties of the linear-u construction over long horizons (Experiment 7; see above).
 - The consumption risk premium of 2.38% is taken from the paper's cited source and is not re-estimated: it requires the wealth-consumption model of Lustig et al.
