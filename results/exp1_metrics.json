@@ -2,7 +2,10 @@
   "max_residual_on_mesh_identities": 2.220446049250313e-15,
   "min_ks_p_value": 0.024057185944645832,
   "max_ks_statistic": 0.01485000000000003,
+  "ks_replicated_tests": 100,
+  "ks_rejection_frequency_5pct": 0.06,
+  "ks_median_p_value": 0.5333677927730082,
   "n_paths": 1000,
-  "runtime_seconds": 429.1,
+  "runtime_seconds": 425.6,
   "peak_memory_mb": 897
 }

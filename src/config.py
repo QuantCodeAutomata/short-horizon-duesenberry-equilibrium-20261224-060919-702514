@@ -37,6 +37,7 @@ E1_CHUNK = 100  # paths per chunk (-); memory control
 E1_AGG_POINTS = 8  # grid points per dimension of the multi-path aggregate studies; not specified
 E1_KS_PATHS = 20000  # paths per sample of the KS homogeneity test (-); not specified in the paper
 E1_KS_DT_EXPONENT = 8  # dt = 2^-8 of the KS test; not specified in the paper
+E1_KS_REPLICATIONS = 50  # independent repetitions of the KS test (-); not specified in the paper
 E1_KS_TIMES = (0.25, 0.75)  # (s, t) of the temporal-homogeneity test; not specified in the paper
 E1_KS_POINTS = ((-1.0, 0.5), (0.8, -0.4))  # states x of the KS test; not specified in the paper
 E1_FLOW_TIMES = (0.0, 0.296875, 0.90625)  # (r, s, t), multiples of 2^-6; not specified

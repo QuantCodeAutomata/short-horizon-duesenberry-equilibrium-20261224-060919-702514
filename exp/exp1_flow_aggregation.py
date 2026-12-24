@@ -94,18 +94,41 @@ def orders(table: pd.DataFrame) -> list[dict]:
     return rows
 
 
-def homogeneity_test() -> list[dict]:
-    """Two-sample KS test of phi_{s,t}(x) against phi_{0,t-s}(x), independent paths."""
+def homogeneity_samples(replication: int) -> list[np.ndarray]:
+    """Independent samples of phi_{s,t}(x) and phi_{0,t-s}(x), shape (paths, points, 2)."""
     s, t = config.E1_KS_TIMES
     dt = 2.0**-config.E1_KS_DT_EXPONENT
     points = np.asarray(config.E1_KS_POINTS)
     samples = []
     for stream, (start, end) in enumerate(((s, t), (0.0, t - s))):
-        dw = brownian_increments((config.SEED, 2, stream), config.E1_KS_PATHS,
-                                 int(round(end / dt)), 2, dt)
+        seed = (config.SEED, 2, stream, replication)
+        dw = brownian_increments(seed, config.E1_KS_PATHS, int(round(end / dt)), 2, dt)
         # phi_{s,t} uses the increments of [s, t] only; phi_{0,t-s} those of [0, t-s].
         samples.append(euler_endpoint(
             points, aggregation.DRIFT, aggregation.DIFFUSION, dw[int(round(start / dt)):], dt))
+    return samples
+
+
+def homogeneity_replications() -> dict[str, float]:
+    """Frequency of p < 0.05 and median p-value over independent repetitions of the test.
+
+    The noise is additive and state independent, so all states share one statistic per
+    coordinate; the first state is used.
+    """
+    p_values = []
+    for replication in range(config.E1_KS_REPLICATIONS):
+        first, second = homogeneity_samples(replication)
+        p_values += [ks_2samp(first[:, 0, j], second[:, 0, j]).pvalue for j in range(2)]
+    p_values = np.asarray(p_values)
+    return {"ks_replicated_tests": p_values.size,
+            "ks_rejection_frequency_5pct": float((p_values < 0.05).mean()),
+            "ks_median_p_value": float(np.median(p_values))}
+
+
+def homogeneity_test() -> list[dict]:
+    """Two-sample KS test of phi_{s,t}(x) against phi_{0,t-s}(x), independent paths."""
+    s, t = config.E1_KS_TIMES
+    samples = homogeneity_samples(0)
     rows = []
     for i, x in enumerate(config.E1_KS_POINTS):
         for j in range(2):
@@ -146,6 +169,7 @@ def main() -> None:
         "max_residual_on_mesh_identities": on_mesh["max_over_paths"].max(),
         "min_ks_p_value": ks["p_value"].min(),
         "max_ks_statistic": ks["ks_statistic"].max(),
+        **homogeneity_replications(),
         "n_paths": config.E1_PATHS,
         "runtime_seconds": round(time.time() - started, 1),
         "peak_memory_mb": resource.getrusage(resource.RUSAGE_SELF).ru_maxrss // 1024,
