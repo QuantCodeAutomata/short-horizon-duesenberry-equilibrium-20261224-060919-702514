@@ -4,7 +4,7 @@ Jaime A. Londoño, "Short-horizon Duesenberry equilibrium" (2026), arXiv:2603.16
 
 Verdicts: *reproduced* = within 10% of the paper's value with the same sign, or the stated identity or property holds (to rounding, or with a residual that vanishes as the mesh is refined); *not reproduced* = opposite sign, more than 50% away, or the property fails; otherwise *partially reproduced*. Experiments 1-4, 6 and 7 are theoretical: the paper gives no numbers, so the targets are its identities. All parameters are in `src/config.py`.
 
-## Experiment 1: Brownian-flow population dynamics, cocycles and pathwise aggregation
+## Experiment 1: Numerical verification of Brownian-flow population dynamics, cocycle identities, and pathwise aggregation (Section 2, Lemma 2.4, Propositions 2.8-2.9, Corollary 2.10)
 
 Synthetic data. Meshes 2^-6 to 2^-10, 1000 paths (discrete measure with 4 atoms, continuous measure with 64 grid points; a 40x40 grid with 4 paths); KS test with 20000 paths per sample; files `exp1_*`.
 
@@ -18,11 +18,11 @@ Synthetic data. Meshes 2^-6 to 2^-10, 1000 paths (discrete measure with 4 atoms,
 | Stochastic term of Eq. (7) against quadratic covariation | error order 0.50 | reproduced |
 | Proposition 2.9, continuous measure | residual order 0.99, drift error 1.00, diffusion error 0.50 | reproduced |
 | Restarted aggregate (Corollary 2.10), off-mesh | order 0.51 | reproduced |
-| Temporal homogeneity (two-sample KS) | 100 repetitions: rejection frequency 0.06 at 5%, median p 0.53 | reproduced |
+| Temporal homogeneity (two-sample KS) | 100 repetitions: rejection frequency 0.06 at 5%, median p 0.53 (the single tests reported in `exp1_homogeneity.csv` have p = 0.15 and 0.024) | reproduced |
 
 Indicator functions are discontinuous, so single paths near a set boundary keep an off-mesh error of order one; only the frequency of such paths falls with the mesh.
 
-## Experiment 2: optimal consumption and investment (Theorem 3.8, Corollary 3.9)
+## Experiment 2: Numerical verification of the optimal consumption-investment theorem for a heterogeneous population (Theorem 3.8, Corollary 3.9)
 
 Synthetic data. 200000 paths for budgets and utilities, 2000 paths and meshes 2^-6 to 2^-12 for the pathwise identities, horizons 0.5, 1, 5 and 20; files `exp2_*`.
 
@@ -39,7 +39,7 @@ Synthetic data. 200000 paths for budgets and utilities, 2000 paths and meshes 2^
 | Budget inequality (23) | candidate error 1.1e-16; largest alternative estimate 1.0020 with y = 1, excess at most 1.6 standard errors | reproduced |
 | Corollary 3.9 aggregates | max residual 4.4e-15 (xi, c); at most 1.4e-14 (pi) | reproduced |
 
-## Experiment 3: short-horizon rolling construction and its vanishing-mesh limit
+## Experiment 3: Short-horizon rolling construction and its vanishing-mesh limit (Definition 4.1, Theorem 4.2, Corollary 4.3)
 
 Synthetic data. Partition meshes 2^-3 to 2^-10, reference mesh 2^-14, 2000 paths (10000 for Eq. (13)); files `exp3_*`.
 
@@ -47,7 +47,7 @@ Synthetic data. Partition meshes 2^-3 to 2^-10, reference mesh 2^-14, 2000 paths
 |---|---|---|
 | xi and pi converge to Theorem 4.2 | orders 0.98, 0.98 | reproduced |
 | c converges, at partition nodes | order 0.96 | reproduced |
-| c converges, supremum over all times at rate O(mesh) | order 0.43 (finest error 0.050) | not reproduced (rate) |
+| c converges, supremum over all times | order 0.43 (finest error 0.050) | reproduced (Theorem 4.2 states pointwise convergence, without a rate) |
 | Financing identity (13) for the limit, 10000 paths | orders 0.49 (both endowments) | reproduced |
 | Loading: analytic integral against H c | max difference 6.7e-16 | reproduced |
 | Loading: numerical time derivative | max difference 0.010 | reproduced |
@@ -56,7 +56,7 @@ Synthetic data. Partition meshes 2^-3 to 2^-10, reference mesh 2^-14, 2000 paths
 | State-tameness, state-price endowment | min H xi = -13 | reproduced |
 | State-tameness, bond-financed endowment | H L has no uniform lower bound | not reproduced |
 
-## Experiment 4: construction of a short-horizon equilibrium (Theorem 4.6, Definition 4.4)
+## Experiment 4: Construction and verification of a short-horizon Duesenberry equilibrium: endogenous state price, market price process, market clearing, and absence of state-tame arbitrage (Theorem 4.6, Definition 4.4)
 
 Synthetic data. Two endowment shares Q/I (constant and state-dependent); meshes 2^-7 to 2^-11, T = 2, 10000 paths, 21 types; long-horizon checks to T = 150 with 4000 paths; files `exp4_*`.
 
@@ -75,7 +75,7 @@ Synthetic data. Two endowment shares Q/I (constant and state-dependent); meshes 
 | Smooth Market Condition (35), kappa = theta / sigma | 1 | between -0.08 and 0.53 | reproduced |
 | Realized sigma and theta against Ito coefficients (RMSE order) | 0.50, 0.51 | 0.50, 0.51 | reproduced |
 
-## Experiment 5: equity-premium and risk-free-rate decompositions (Table 1, Remarks 4.8-4.9)
+## Experiment 5: Empirical evaluation of the equity-premium and risk-free-rate decompositions: reproducing Table 1 and the interest-rate calculations of Remarks 4.8-4.9
 
 Public annual, quarterly and monthly data; sources under Deviations; files `exp5_*`.
 
@@ -101,13 +101,13 @@ sigma^2 is the proxy prediction of the premium. EP > sigma^2 holds in all six sa
 | Observed nominal / real bill rate | 4.73% / 1.01% | 4.73% / 0.8-2% | reproduced |
 | Precautionary term | 0.015% | 0.02% | reproduced |
 | b^c per capita, nominal / real | 5.42% / 2.19% | 5.55% / 2.31% | reproduced |
-| sigma^c | 1.46% | 1.24% | partially reproduced |
+| sigma^c (per capita, real / nominal) | 1.46% / 1.71% | 1.24% | partially reproduced |
 
 With total (not per-capita) consumption, b^c is 6.59% nominal and 3.36% real (partially reproduced). Using b^c = 2.31% in Eq. (46) gives a real rate of 1.31%.
 
 ### Implied impatience volatility and labor-wealth volatility
 
-sigma^{-d eta} = sigma^c - theta lies between -0.42 and -0.24, so the implied covariation with consumption growth is negative in every sample (-0.006 to -0.003 per year). This requires the loading to be about 17-34 times as volatile as consumption and to move against it; these data do not observe the loading, so the requirement cannot be tested directly. Under two-component aggregation with a labor share of 2/3, the labor-wealth volatility needed to reach theta is 0.30-0.69 across samples and correlations. The predicted premium (Eq. (45)) matches the observed one only if total-wealth volatility is about 1.5 to 2.8 times equity volatility.
+sigma^{-d eta} = sigma^c - theta lies between -0.42 and -0.24, so the implied covariation with consumption growth is negative in every sample (-0.006 to -0.003 per year). This requires the loading to be about 17-34 times as volatile as consumption and to move against it; these data do not observe the loading, so the requirement cannot be tested directly. Under two-component aggregation with a labor share of 2/3, the labor-wealth volatility needed to reach theta is 0.30-0.69 across samples and correlations. The predicted premium (Eq. (45)) matches the observed one only if total-wealth volatility is about 1.5 to 2.7 times equity volatility. With the paper's inputs, the consumption risk premium of 2.38% is about 155 times the precautionary term of a homogeneous population, which is the amplification that a negative covariation has to deliver.
 
 The paper states that household borrowing rates are higher and more volatile than market rates:
 
@@ -118,7 +118,7 @@ The paper states that household borrowing rates are higher and more volatile tha
 
 Their log changes have annualized volatility 0.05-0.06. Read as a first-order price sensitivity, a labor-wealth volatility of 0.30-0.69 from these rates alone would need a duration of 36-89 years.
 
-## Experiment 6: labor-wealth primitive (Example 5.1, Remark 5.2)
+## Experiment 6: Simulation of the labor-wealth-primitive parametrization of a short-horizon Duesenberry equilibrium (Example 5.1, Remark 5.2)
 
 Synthetic data. Meshes 2^-6 to 2^-10, T = 2, 10000 paths; long-horizon identities to T = 250 with 1000 paths (5000 values over paths and types); files `exp6_*`.
 
@@ -137,7 +137,7 @@ Synthetic data. Meshes 2^-6 to 2^-10, T = 2, 10000 paths; long-horizon identitie
 | Stock clearing, estimated hedge | max residual 2.5e-9, order 2.31 | reproduced |
 | No-labor-income case (Remark 5.2): Q = L = 0, P = eta / H | residuals <= 4.4e-16 | reproduced |
 
-## Experiment 7: labor-income primitive (Example 5.3)
+## Experiment 7: Simulation of the labor-income-primitive parametrization of a short-horizon Duesenberry equilibrium (Example 5.3)
 
 Synthetic data, same environment and configuration as Experiment 6; files `exp7_*`.
 
@@ -155,22 +155,22 @@ Synthetic data, same environment and configuration as Experiment 6; files `exp7_
 | int_0^inf H Q = y eta_0 chi_0 (relative error, T = 250) | 5e-6 | 0.38 | 3e-6 | not reproduced for the linear u |
 | chi >= 0 up to T = 250 | holds | fails on all paths (first at t = 19.8-22.8) | holds | not reproduced for the linear u |
 
-The chi primitive and u = 2 f eta/eta_0 satisfy the properties of Example 5.3 over the long horizon. A u that grows linearly in time satisfies Eq. (51) only on a finite horizon: the right-hand inequality eventually fails, chi turns negative and the infinite-horizon identity does not hold.
+The chi primitive and u = 2 f eta/eta_0 satisfy the properties of Example 5.3 over the long horizon. A u that grows linearly in time from u_0 > f satisfies Eq. (51) only on a finite horizon: the right-hand inequality eventually fails, chi turns negative and the infinite-horizon identity does not hold. This follows from Eq. (51): since eta_t tends to 0, a non-decreasing u has int_0^inf (-d eta) u >= eta_0 u_0, which exceeds eta_0 f whenever u_0 > f. The paper offers a non-decreasing u with u_0 >= f as a case where the left inequality holds; the right inequality then holds at all times only if u = f.
 
 ## Deviations from the paper
 
 - The paper gives no numerical values for the flows, populations, income, impatience, endowments or meshes in Experiments 1-4, 6 and 7; `src/config.py` holds the chosen values.
+- Experiment 1: to limit run time and memory, the 1000-path study of the continuous measure uses an 8x8 grid of types; the 40x40 grid is run on 4 paths.
 - State-tameness: a deterministic endowment value L (bond-financed) makes H L unbounded below because H is unbounded, so it does not meet the paper's uniform lower bound. Experiments 2 and 3 therefore also run the endowment Q = q e^{-at}/H, L = -q e^{-at}/(aH), hedged in the stock, for which H L is bounded.
 - Population growth is h = 0 (Lambda = 1) in Experiments 2-4, 6 and 7; the weights of Eq. (47) are then the population weights, so A_t(x), which the paper does not define explicitly, reduces to the constant 1. The labor-wealth primitive B_t(x) of Example 5.1 is deterministic.
-- Experiment 3: c freezes the impatience rate at the last partition node, and gamma(phi_t) moves like a Brownian path between nodes, so the supremum error of c is of order mesh^0.5, not mesh. At the nodes the order is 0.96.
+- Experiment 3: the paper states pointwise convergence without a rate. xi and pi converge at order O(mesh), as does c at partition nodes (order 0.96), but the supremum of the error of c over all times does not (order 0.43): c freezes the impatience rate at the last partition node, and gamma(phi_t) moves like a Brownian path between nodes, which gives an order of about mesh^0.5.
 - Experiment 4: besides the constant share, a state-dependent share is run; its conditional expectations come from a Feynman-Kac partial differential equation (checked by Monte Carlo and by regression), since eta depends on the path and the pair (t, W_t) alone is not a sufficient state.
-- Experiment 7: u = 2 f eta/eta_0 is added as a choice that satisfies both inequalities of Eq. (51) at all times.
+- Experiment 7: in the linear case u_0 - f and eps are scaled by 1 / int y dmu, which keeps int y u dmu < 1. u = 2 f eta/eta_0 is added as a choice that satisfies both inequalities of Eq. (51) at all times.
 - Experiment 5: the paper's arithmetic for the real constant-impatience rate (2.31% + 1.2% - 0.015%) gives 3.49%, while it reports about 3.2%.
-- Experiment 5: the paper relies on the cited studies and does not specify series or return conventions. The series used are the JST database (release 6), Shiller's annual data, the CRSP value-weighted market factor from the Ken French library, FRED (bill rate, personal consumption, population, lending rates) and the Massive inflation series (CPI). The series and convention in each Table 1 row above were chosen to follow the cited study's construction; the alternatives are in `exp5_table1.csv`. The inputs b^c, gamma, sigma^c and the consumption risk premium are the paper's values.
+- Experiment 5: the paper relies on the cited studies and does not specify series or return conventions. The series used are the JST database (release 6), Shiller's annual data, the CRSP value-weighted market factor from the Ken French library, FRED (bill rate, personal consumption, population, lending rates) and the Massive inflation series (CPI). The JST U.S. equity returns start in 1872, so the row 1870-2015 covers 1872-2015. The series and convention in each Table 1 row above were chosen to follow the cited study's construction; the alternatives are in `exp5_table1.csv`. The inputs b^c, gamma, sigma^c and the consumption risk premium are the paper's values.
 
 ## Not reproduced
 
-- O(mesh) supremum convergence of c in the rolling construction (Experiment 3; see above).
 - State-tameness for the bond-financed endowment (Experiments 2 and 3; see above).
 - Higher volatility of household borrowing rates than of the bill rate (Remark 4.9): not found in the two lending-rate series (Experiment 5).
 - Properties of the linear-u construction over long horizons (Experiment 7; see above).
